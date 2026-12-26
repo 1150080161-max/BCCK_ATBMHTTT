@@ -1,0 +1,9 @@
+{
+  "seeds": [127, 2026, 42],
+  "weight_draws_per_seed": 100,
+  "relative_weight_perturbation": 0.2,
+  "runtime_repeats": 100,
+  "risk_comparison": "rank only, different score scales",
+  "dataset": "published ICISSP 2025 Table 10 case",
+  "notes": "Weight draws are sensitivity analyses on the same published data, not independent datasets or cross-validation."
+}

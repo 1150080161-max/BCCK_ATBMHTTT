@@ -1,0 +1,19 @@
+asset,method,risk,rank
+Medical Sensors,SAW,0.04346495999999999,1
+Insulin Pumps,SAW,0.030730957031249992,2
+Heart Monitors,SAW,0.011447099999999998,3
+Medical Sensors,WP,0.05490128617781493,1
+Insulin Pumps,WP,0.04559201887861135,2
+Heart Monitors,WP,0.02951013603264434,3
+Medical Sensors,MADM-Mono,0.03982802677876904,1
+Insulin Pumps,MADM-Mono,0.03025149006586779,2
+Heart Monitors,MADM-Mono,0.008819902832203965,3
+Medical Sensors,Traditional,0.7199999999999999,2
+Insulin Pumps,Traditional,0.8671874999999999,1
+Heart Monitors,Traditional,0.44239999999999996,3
+Medical Sensors,AHP_adapted,0.3420508881524259,2
+Insulin Pumps,AHP_adapted,0.3703136765782175,1
+Heart Monitors,AHP_adapted,0.2876354352693566,3
+Medical Sensors,MARCOS_adapted,0.6701094159079253,2
+Insulin Pumps,MARCOS_adapted,0.7220461045492622,1
+Heart Monitors,MARCOS_adapted,0.5629411021241346,3

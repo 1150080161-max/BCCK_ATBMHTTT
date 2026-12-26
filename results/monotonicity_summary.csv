@@ -1,0 +1,4 @@
+method,violations,comparisons
+MADM-Mono,0,60
+SAW,0,60
+WP,60,60

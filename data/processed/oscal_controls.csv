@@ -1,0 +1,1197 @@
+﻿control_id,family_id,family_title,control_title,parent_id,control_type,status,source_version
+ac-1,ac,Access Control,Policy and Procedures,,base,,5.2.0
+ac-2,ac,Access Control,Account Management,,base,,5.2.0
+ac-2.1,ac,Access Control,Automated System Account Management,ac-2,enhancement,,5.2.0
+ac-2.2,ac,Access Control,Automated Temporary and Emergency Account Management,ac-2,enhancement,,5.2.0
+ac-2.3,ac,Access Control,Disable Accounts,ac-2,enhancement,,5.2.0
+ac-2.4,ac,Access Control,Automated Audit Actions,ac-2,enhancement,,5.2.0
+ac-2.5,ac,Access Control,Inactivity Logout,ac-2,enhancement,,5.2.0
+ac-2.6,ac,Access Control,Dynamic Privilege Management,ac-2,enhancement,,5.2.0
+ac-2.7,ac,Access Control,Privileged User Accounts,ac-2,enhancement,,5.2.0
+ac-2.8,ac,Access Control,Dynamic Account Management,ac-2,enhancement,,5.2.0
+ac-2.9,ac,Access Control,Restrictions on Use of Shared and Group Accounts,ac-2,enhancement,,5.2.0
+ac-2.10,ac,Access Control,Shared and Group Account Credential Change,ac-2,enhancement,withdrawn,5.2.0
+ac-2.11,ac,Access Control,Usage Conditions,ac-2,enhancement,,5.2.0
+ac-2.12,ac,Access Control,Account Monitoring for Atypical Usage,ac-2,enhancement,,5.2.0
+ac-2.13,ac,Access Control,Disable Accounts for High-risk Individuals,ac-2,enhancement,,5.2.0
+ac-3,ac,Access Control,Access Enforcement,,base,,5.2.0
+ac-3.1,ac,Access Control,Restricted Access to Privileged Functions,ac-3,enhancement,withdrawn,5.2.0
+ac-3.2,ac,Access Control,Dual Authorization,ac-3,enhancement,,5.2.0
+ac-3.3,ac,Access Control,Mandatory Access Control,ac-3,enhancement,,5.2.0
+ac-3.4,ac,Access Control,Discretionary Access Control,ac-3,enhancement,,5.2.0
+ac-3.5,ac,Access Control,Security-relevant Information,ac-3,enhancement,,5.2.0
+ac-3.6,ac,Access Control,Protection of User and System Information,ac-3,enhancement,withdrawn,5.2.0
+ac-3.7,ac,Access Control,Role-based Access Control,ac-3,enhancement,,5.2.0
+ac-3.8,ac,Access Control,Revocation of Access Authorizations,ac-3,enhancement,,5.2.0
+ac-3.9,ac,Access Control,Controlled Release,ac-3,enhancement,,5.2.0
+ac-3.10,ac,Access Control,Audited Override of Access Control Mechanisms,ac-3,enhancement,,5.2.0
+ac-3.11,ac,Access Control,Restrict Access to Specific Information Types,ac-3,enhancement,,5.2.0
+ac-3.12,ac,Access Control,Assert and Enforce Application Access,ac-3,enhancement,,5.2.0
+ac-3.13,ac,Access Control,Attribute-based Access Control,ac-3,enhancement,,5.2.0
+ac-3.14,ac,Access Control,Individual Access,ac-3,enhancement,,5.2.0
+ac-3.15,ac,Access Control,Discretionary and Mandatory Access Control,ac-3,enhancement,,5.2.0
+ac-4,ac,Access Control,Information Flow Enforcement,,base,,5.2.0
+ac-4.1,ac,Access Control,Object Security and Privacy Attributes,ac-4,enhancement,,5.2.0
+ac-4.2,ac,Access Control,Processing Domains,ac-4,enhancement,,5.2.0
+ac-4.3,ac,Access Control,Dynamic Information Flow Control,ac-4,enhancement,,5.2.0
+ac-4.4,ac,Access Control,Flow Control of Encrypted Information,ac-4,enhancement,,5.2.0
+ac-4.5,ac,Access Control,Embedded Data Types,ac-4,enhancement,,5.2.0
+ac-4.6,ac,Access Control,Metadata,ac-4,enhancement,,5.2.0
+ac-4.7,ac,Access Control,One-way Flow Mechanisms,ac-4,enhancement,,5.2.0
+ac-4.8,ac,Access Control,Security and Privacy Policy Filters,ac-4,enhancement,,5.2.0
+ac-4.9,ac,Access Control,Human Reviews,ac-4,enhancement,,5.2.0
+ac-4.10,ac,Access Control,Enable and Disable Security or Privacy Policy Filters,ac-4,enhancement,,5.2.0
+ac-4.11,ac,Access Control,Configuration of Security or Privacy Policy Filters,ac-4,enhancement,,5.2.0
+ac-4.12,ac,Access Control,Data Type Identifiers,ac-4,enhancement,,5.2.0
+ac-4.13,ac,Access Control,Decomposition into Policy-relevant Subcomponents,ac-4,enhancement,,5.2.0
+ac-4.14,ac,Access Control,Security or Privacy Policy Filter Constraints,ac-4,enhancement,,5.2.0
+ac-4.15,ac,Access Control,Detection of Unsanctioned Information,ac-4,enhancement,,5.2.0
+ac-4.16,ac,Access Control,Information Transfers on Interconnected Systems,ac-4,enhancement,withdrawn,5.2.0
+ac-4.17,ac,Access Control,Domain Authentication,ac-4,enhancement,,5.2.0
+ac-4.18,ac,Access Control,Security Attribute Binding,ac-4,enhancement,withdrawn,5.2.0
+ac-4.19,ac,Access Control,Validation of Metadata,ac-4,enhancement,,5.2.0
+ac-4.20,ac,Access Control,Approved Solutions,ac-4,enhancement,,5.2.0
+ac-4.21,ac,Access Control,Physical or Logical Separation of Information Flows,ac-4,enhancement,,5.2.0
+ac-4.22,ac,Access Control,Access Only,ac-4,enhancement,,5.2.0
+ac-4.23,ac,Access Control,Modify Non-releasable Information,ac-4,enhancement,,5.2.0
+ac-4.24,ac,Access Control,Internal Normalized Format,ac-4,enhancement,,5.2.0
+ac-4.25,ac,Access Control,Data Sanitization,ac-4,enhancement,,5.2.0
+ac-4.26,ac,Access Control,Audit Filtering Actions,ac-4,enhancement,,5.2.0
+ac-4.27,ac,Access Control,Redundant/Independent Filtering Mechanisms,ac-4,enhancement,,5.2.0
+ac-4.28,ac,Access Control,Linear Filter Pipelines,ac-4,enhancement,,5.2.0
+ac-4.29,ac,Access Control,Filter Orchestration Engines,ac-4,enhancement,,5.2.0
+ac-4.30,ac,Access Control,Filter Mechanisms Using Multiple Processes,ac-4,enhancement,,5.2.0
+ac-4.31,ac,Access Control,Failed Content Transfer Prevention,ac-4,enhancement,,5.2.0
+ac-4.32,ac,Access Control,Process Requirements for Information Transfer,ac-4,enhancement,,5.2.0
+ac-5,ac,Access Control,Separation of Duties,,base,,5.2.0
+ac-6,ac,Access Control,Least Privilege,,base,,5.2.0
+ac-6.1,ac,Access Control,Authorize Access to Security Functions,ac-6,enhancement,,5.2.0
+ac-6.2,ac,Access Control,Non-privileged Access for Nonsecurity Functions,ac-6,enhancement,,5.2.0
+ac-6.3,ac,Access Control,Network Access to Privileged Commands,ac-6,enhancement,,5.2.0
+ac-6.4,ac,Access Control,Separate Processing Domains,ac-6,enhancement,,5.2.0
+ac-6.5,ac,Access Control,Privileged Accounts,ac-6,enhancement,,5.2.0
+ac-6.6,ac,Access Control,Privileged Access by Non-organizational Users,ac-6,enhancement,,5.2.0
+ac-6.7,ac,Access Control,Review of User Privileges,ac-6,enhancement,,5.2.0
+ac-6.8,ac,Access Control,Privilege Levels for Code Execution,ac-6,enhancement,,5.2.0
+ac-6.9,ac,Access Control,Log Use of Privileged Functions,ac-6,enhancement,,5.2.0
+ac-6.10,ac,Access Control,Prohibit Non-privileged Users from Executing Privileged Functions,ac-6,enhancement,,5.2.0
+ac-7,ac,Access Control,Unsuccessful Logon Attempts,,base,,5.2.0
+ac-7.1,ac,Access Control,Automatic Account Lock,ac-7,enhancement,withdrawn,5.2.0
+ac-7.2,ac,Access Control,Purge or Wipe Mobile Device,ac-7,enhancement,,5.2.0
+ac-7.3,ac,Access Control,Biometric Attempt Limiting,ac-7,enhancement,,5.2.0
+ac-7.4,ac,Access Control,Use of Alternate Authentication Factor,ac-7,enhancement,,5.2.0
+ac-8,ac,Access Control,System Use Notification,,base,,5.2.0
+ac-9,ac,Access Control,Previous Logon Notification,,base,,5.2.0
+ac-9.1,ac,Access Control,Unsuccessful Logons,ac-9,enhancement,,5.2.0
+ac-9.2,ac,Access Control,Successful and Unsuccessful Logons,ac-9,enhancement,,5.2.0
+ac-9.3,ac,Access Control,Notification of Account Changes,ac-9,enhancement,,5.2.0
+ac-9.4,ac,Access Control,Additional Logon Information,ac-9,enhancement,,5.2.0
+ac-10,ac,Access Control,Concurrent Session Control,,base,,5.2.0
+ac-11,ac,Access Control,Device Lock,,base,,5.2.0
+ac-11.1,ac,Access Control,Pattern-hiding Displays,ac-11,enhancement,,5.2.0
+ac-12,ac,Access Control,Session Termination,,base,,5.2.0
+ac-12.1,ac,Access Control,User-initiated Logouts,ac-12,enhancement,,5.2.0
+ac-12.2,ac,Access Control,Termination Message,ac-12,enhancement,,5.2.0
+ac-12.3,ac,Access Control,Timeout Warning Message,ac-12,enhancement,,5.2.0
+ac-13,ac,Access Control,Supervision and Review — Access Control,,base,withdrawn,5.2.0
+ac-14,ac,Access Control,Permitted Actions Without Identification or Authentication,,base,,5.2.0
+ac-14.1,ac,Access Control,Necessary Uses,ac-14,enhancement,withdrawn,5.2.0
+ac-15,ac,Access Control,Automated Marking,,base,withdrawn,5.2.0
+ac-16,ac,Access Control,Security and Privacy Attributes,,base,,5.2.0
+ac-16.1,ac,Access Control,Dynamic Attribute Association,ac-16,enhancement,,5.2.0
+ac-16.2,ac,Access Control,Attribute Value Changes by Authorized Individuals,ac-16,enhancement,,5.2.0
+ac-16.3,ac,Access Control,Maintenance of Attribute Associations by System,ac-16,enhancement,,5.2.0
+ac-16.4,ac,Access Control,Association of Attributes by Authorized Individuals,ac-16,enhancement,,5.2.0
+ac-16.5,ac,Access Control,Attribute Displays on Objects to Be Output,ac-16,enhancement,,5.2.0
+ac-16.6,ac,Access Control,Maintenance of Attribute Association,ac-16,enhancement,,5.2.0
+ac-16.7,ac,Access Control,Consistent Attribute Interpretation,ac-16,enhancement,,5.2.0
+ac-16.8,ac,Access Control,Association Techniques and Technologies,ac-16,enhancement,,5.2.0
+ac-16.9,ac,Access Control,Attribute Reassignment — Regrading Mechanisms,ac-16,enhancement,,5.2.0
+ac-16.10,ac,Access Control,Attribute Configuration by Authorized Individuals,ac-16,enhancement,,5.2.0
+ac-17,ac,Access Control,Remote Access,,base,,5.2.0
+ac-17.1,ac,Access Control,Monitoring and Control,ac-17,enhancement,,5.2.0
+ac-17.2,ac,Access Control,Protection of Confidentiality and Integrity Using Encryption,ac-17,enhancement,,5.2.0
+ac-17.3,ac,Access Control,Managed Access Control Points,ac-17,enhancement,,5.2.0
+ac-17.4,ac,Access Control,Privileged Commands and Access,ac-17,enhancement,,5.2.0
+ac-17.5,ac,Access Control,Monitoring for Unauthorized Connections,ac-17,enhancement,withdrawn,5.2.0
+ac-17.6,ac,Access Control,Protection of Mechanism Information,ac-17,enhancement,,5.2.0
+ac-17.7,ac,Access Control,Additional Protection for Security Function Access,ac-17,enhancement,withdrawn,5.2.0
+ac-17.8,ac,Access Control,Disable Nonsecure Network Protocols,ac-17,enhancement,withdrawn,5.2.0
+ac-17.9,ac,Access Control,Disconnect or Disable Access,ac-17,enhancement,,5.2.0
+ac-17.10,ac,Access Control,Authenticate Remote Commands,ac-17,enhancement,,5.2.0
+ac-18,ac,Access Control,Wireless Access,,base,,5.2.0
+ac-18.1,ac,Access Control,Authentication and Encryption,ac-18,enhancement,,5.2.0
+ac-18.2,ac,Access Control,Monitoring Unauthorized Connections,ac-18,enhancement,withdrawn,5.2.0
+ac-18.3,ac,Access Control,Disable Wireless Networking,ac-18,enhancement,,5.2.0
+ac-18.4,ac,Access Control,Restrict Configurations by Users,ac-18,enhancement,,5.2.0
+ac-18.5,ac,Access Control,Antennas and Transmission Power Levels,ac-18,enhancement,,5.2.0
+ac-19,ac,Access Control,Access Control for Mobile Devices,,base,,5.2.0
+ac-19.1,ac,Access Control,Use of Writable and Portable Storage Devices,ac-19,enhancement,withdrawn,5.2.0
+ac-19.2,ac,Access Control,Use of Personally Owned Portable Storage Devices,ac-19,enhancement,withdrawn,5.2.0
+ac-19.3,ac,Access Control,Use of Portable Storage Devices with No Identifiable Owner,ac-19,enhancement,withdrawn,5.2.0
+ac-19.4,ac,Access Control,Restrictions for Classified Information,ac-19,enhancement,,5.2.0
+ac-19.5,ac,Access Control,Full Device or Container-based Encryption,ac-19,enhancement,,5.2.0
+ac-20,ac,Access Control,Use of External Systems,,base,,5.2.0
+ac-20.1,ac,Access Control,Limits on Authorized Use,ac-20,enhancement,,5.2.0
+ac-20.2,ac,Access Control,Portable Storage Devices — Restricted Use,ac-20,enhancement,,5.2.0
+ac-20.3,ac,Access Control,Non-organizationally Owned Systems — Restricted Use,ac-20,enhancement,,5.2.0
+ac-20.4,ac,Access Control,Network Accessible Storage Devices — Prohibited Use,ac-20,enhancement,,5.2.0
+ac-20.5,ac,Access Control,Portable Storage Devices — Prohibited Use,ac-20,enhancement,,5.2.0
+ac-21,ac,Access Control,Information Sharing,,base,,5.2.0
+ac-21.1,ac,Access Control,Automated Decision Support,ac-21,enhancement,,5.2.0
+ac-21.2,ac,Access Control,Information Search and Retrieval,ac-21,enhancement,,5.2.0
+ac-22,ac,Access Control,Publicly Accessible Content,,base,,5.2.0
+ac-23,ac,Access Control,Data Mining Protection,,base,,5.2.0
+ac-24,ac,Access Control,Access Control Decisions,,base,,5.2.0
+ac-24.1,ac,Access Control,Transmit Access Authorization Information,ac-24,enhancement,,5.2.0
+ac-24.2,ac,Access Control,No User or Process Identity,ac-24,enhancement,,5.2.0
+ac-25,ac,Access Control,Reference Monitor,,base,,5.2.0
+at-1,at,Awareness and Training,Policy and Procedures,,base,,5.2.0
+at-2,at,Awareness and Training,Literacy Training and Awareness,,base,,5.2.0
+at-2.1,at,Awareness and Training,Practical Exercises,at-2,enhancement,,5.2.0
+at-2.2,at,Awareness and Training,Insider Threat,at-2,enhancement,,5.2.0
+at-2.3,at,Awareness and Training,Social Engineering and Mining,at-2,enhancement,,5.2.0
+at-2.4,at,Awareness and Training,Suspicious Communications and Anomalous System Behavior,at-2,enhancement,,5.2.0
+at-2.5,at,Awareness and Training,Advanced Persistent Threat,at-2,enhancement,,5.2.0
+at-2.6,at,Awareness and Training,Cyber Threat Environment,at-2,enhancement,,5.2.0
+at-3,at,Awareness and Training,Role-based Training,,base,,5.2.0
+at-3.1,at,Awareness and Training,Environmental Controls,at-3,enhancement,,5.2.0
+at-3.2,at,Awareness and Training,Physical Security Controls,at-3,enhancement,,5.2.0
+at-3.3,at,Awareness and Training,Practical Exercises,at-3,enhancement,,5.2.0
+at-3.4,at,Awareness and Training,Suspicious Communications and Anomalous System Behavior,at-3,enhancement,withdrawn,5.2.0
+at-3.5,at,Awareness and Training,Processing Personally Identifiable Information,at-3,enhancement,,5.2.0
+at-4,at,Awareness and Training,Training Records,,base,,5.2.0
+at-5,at,Awareness and Training,Contacts with Security Groups and Associations,,base,withdrawn,5.2.0
+at-6,at,Awareness and Training,Training Feedback,,base,,5.2.0
+au-1,au,Audit and Accountability,Policy and Procedures,,base,,5.2.0
+au-2,au,Audit and Accountability,Event Logging,,base,,5.2.0
+au-2.1,au,Audit and Accountability,Compilation of Audit Records from Multiple Sources,au-2,enhancement,withdrawn,5.2.0
+au-2.2,au,Audit and Accountability,Selection of Audit Events by Component,au-2,enhancement,withdrawn,5.2.0
+au-2.3,au,Audit and Accountability,Reviews and Updates,au-2,enhancement,withdrawn,5.2.0
+au-2.4,au,Audit and Accountability,Privileged Functions,au-2,enhancement,withdrawn,5.2.0
+au-3,au,Audit and Accountability,Content of Audit Records,,base,,5.2.0
+au-3.1,au,Audit and Accountability,Additional Audit Information,au-3,enhancement,,5.2.0
+au-3.2,au,Audit and Accountability,Centralized Management of Planned Audit Record Content,au-3,enhancement,withdrawn,5.2.0
+au-3.3,au,Audit and Accountability,Limit Personally Identifiable Information Elements,au-3,enhancement,,5.2.0
+au-4,au,Audit and Accountability,Audit Log Storage Capacity,,base,,5.2.0
+au-4.1,au,Audit and Accountability,Transfer to Alternate Storage,au-4,enhancement,,5.2.0
+au-5,au,Audit and Accountability,Response to Audit Logging Process Failures,,base,,5.2.0
+au-5.1,au,Audit and Accountability,Storage Capacity Warning,au-5,enhancement,,5.2.0
+au-5.2,au,Audit and Accountability,Real-time Alerts,au-5,enhancement,,5.2.0
+au-5.3,au,Audit and Accountability,Configurable Traffic Volume Thresholds,au-5,enhancement,,5.2.0
+au-5.4,au,Audit and Accountability,Shutdown on Failure,au-5,enhancement,,5.2.0
+au-5.5,au,Audit and Accountability,Alternate Audit Logging Capability,au-5,enhancement,,5.2.0
+au-6,au,Audit and Accountability,"Audit Record Review, Analysis, and Reporting",,base,,5.2.0
+au-6.1,au,Audit and Accountability,Automated Process Integration,au-6,enhancement,,5.2.0
+au-6.2,au,Audit and Accountability,Automated Security Alerts,au-6,enhancement,withdrawn,5.2.0
+au-6.3,au,Audit and Accountability,Correlate Audit Record Repositories,au-6,enhancement,,5.2.0
+au-6.4,au,Audit and Accountability,Central Review and Analysis,au-6,enhancement,,5.2.0
+au-6.5,au,Audit and Accountability,Integrated Analysis of Audit Records,au-6,enhancement,,5.2.0
+au-6.6,au,Audit and Accountability,Correlation with Physical Monitoring,au-6,enhancement,,5.2.0
+au-6.7,au,Audit and Accountability,Permitted Actions,au-6,enhancement,,5.2.0
+au-6.8,au,Audit and Accountability,Full Text Analysis of Privileged Commands,au-6,enhancement,,5.2.0
+au-6.9,au,Audit and Accountability,Correlation with Information from Nontechnical Sources,au-6,enhancement,,5.2.0
+au-6.10,au,Audit and Accountability,Audit Level Adjustment,au-6,enhancement,withdrawn,5.2.0
+au-7,au,Audit and Accountability,Audit Record Reduction and Report Generation,,base,,5.2.0
+au-7.1,au,Audit and Accountability,Automatic Processing,au-7,enhancement,,5.2.0
+au-7.2,au,Audit and Accountability,Automatic Sort and Search,au-7,enhancement,withdrawn,5.2.0
+au-8,au,Audit and Accountability,Time Stamps,,base,,5.2.0
+au-8.1,au,Audit and Accountability,Synchronization with Authoritative Time Source,au-8,enhancement,withdrawn,5.2.0
+au-8.2,au,Audit and Accountability,Secondary Authoritative Time Source,au-8,enhancement,withdrawn,5.2.0
+au-9,au,Audit and Accountability,Protection of Audit Information,,base,,5.2.0
+au-9.1,au,Audit and Accountability,Hardware Write-once Media,au-9,enhancement,,5.2.0
+au-9.2,au,Audit and Accountability,Store on Separate Physical Systems or Components,au-9,enhancement,,5.2.0
+au-9.3,au,Audit and Accountability,Cryptographic Protection,au-9,enhancement,,5.2.0
+au-9.4,au,Audit and Accountability,Access by Subset of Privileged Users,au-9,enhancement,,5.2.0
+au-9.5,au,Audit and Accountability,Dual Authorization,au-9,enhancement,,5.2.0
+au-9.6,au,Audit and Accountability,Read-only Access,au-9,enhancement,,5.2.0
+au-9.7,au,Audit and Accountability,Store on Component with Different Operating System,au-9,enhancement,,5.2.0
+au-10,au,Audit and Accountability,Non-repudiation,,base,,5.2.0
+au-10.1,au,Audit and Accountability,Association of Identities,au-10,enhancement,,5.2.0
+au-10.2,au,Audit and Accountability,Validate Binding of Information Producer Identity,au-10,enhancement,,5.2.0
+au-10.3,au,Audit and Accountability,Chain of Custody,au-10,enhancement,,5.2.0
+au-10.4,au,Audit and Accountability,Validate Binding of Information Reviewer Identity,au-10,enhancement,,5.2.0
+au-10.5,au,Audit and Accountability,Digital Signatures,au-10,enhancement,withdrawn,5.2.0
+au-11,au,Audit and Accountability,Audit Record Retention,,base,,5.2.0
+au-11.1,au,Audit and Accountability,Long-term Retrieval Capability,au-11,enhancement,,5.2.0
+au-12,au,Audit and Accountability,Audit Record Generation,,base,,5.2.0
+au-12.1,au,Audit and Accountability,System-wide and Time-correlated Audit Trail,au-12,enhancement,,5.2.0
+au-12.2,au,Audit and Accountability,Standardized Formats,au-12,enhancement,,5.2.0
+au-12.3,au,Audit and Accountability,Changes by Authorized Individuals,au-12,enhancement,,5.2.0
+au-12.4,au,Audit and Accountability,Query Parameter Audits of Personally Identifiable Information,au-12,enhancement,,5.2.0
+au-13,au,Audit and Accountability,Monitoring for Information Disclosure,,base,,5.2.0
+au-13.1,au,Audit and Accountability,Use of Automated Tools,au-13,enhancement,,5.2.0
+au-13.2,au,Audit and Accountability,Review of Monitored Sites,au-13,enhancement,,5.2.0
+au-13.3,au,Audit and Accountability,Unauthorized Replication of Information,au-13,enhancement,,5.2.0
+au-14,au,Audit and Accountability,Session Audit,,base,,5.2.0
+au-14.1,au,Audit and Accountability,System Start-up,au-14,enhancement,,5.2.0
+au-14.2,au,Audit and Accountability,Capture and Record Content,au-14,enhancement,withdrawn,5.2.0
+au-14.3,au,Audit and Accountability,Remote Viewing and Listening,au-14,enhancement,,5.2.0
+au-15,au,Audit and Accountability,Alternate Audit Logging Capability,,base,withdrawn,5.2.0
+au-16,au,Audit and Accountability,Cross-organizational Audit Logging,,base,,5.2.0
+au-16.1,au,Audit and Accountability,Identity Preservation,au-16,enhancement,,5.2.0
+au-16.2,au,Audit and Accountability,Sharing of Audit Information,au-16,enhancement,,5.2.0
+au-16.3,au,Audit and Accountability,Disassociability,au-16,enhancement,,5.2.0
+ca-1,ca,"Assessment, Authorization, and Monitoring",Policy and Procedures,,base,,5.2.0
+ca-2,ca,"Assessment, Authorization, and Monitoring",Control Assessments,,base,,5.2.0
+ca-2.1,ca,"Assessment, Authorization, and Monitoring",Independent Assessors,ca-2,enhancement,,5.2.0
+ca-2.2,ca,"Assessment, Authorization, and Monitoring",Specialized Assessments,ca-2,enhancement,,5.2.0
+ca-2.3,ca,"Assessment, Authorization, and Monitoring",Leveraging Results from External Organizations,ca-2,enhancement,,5.2.0
+ca-3,ca,"Assessment, Authorization, and Monitoring",Information Exchange,,base,,5.2.0
+ca-3.1,ca,"Assessment, Authorization, and Monitoring",Unclassified National Security System Connections,ca-3,enhancement,withdrawn,5.2.0
+ca-3.2,ca,"Assessment, Authorization, and Monitoring",Classified National Security System Connections,ca-3,enhancement,withdrawn,5.2.0
+ca-3.3,ca,"Assessment, Authorization, and Monitoring",Unclassified Non-national Security System Connections,ca-3,enhancement,withdrawn,5.2.0
+ca-3.4,ca,"Assessment, Authorization, and Monitoring",Connections to Public Networks,ca-3,enhancement,withdrawn,5.2.0
+ca-3.5,ca,"Assessment, Authorization, and Monitoring",Restrictions on External System Connections,ca-3,enhancement,withdrawn,5.2.0
+ca-3.6,ca,"Assessment, Authorization, and Monitoring",Transfer Authorizations,ca-3,enhancement,,5.2.0
+ca-3.7,ca,"Assessment, Authorization, and Monitoring",Transitive Information Exchanges,ca-3,enhancement,,5.2.0
+ca-4,ca,"Assessment, Authorization, and Monitoring",Security Certification,,base,withdrawn,5.2.0
+ca-5,ca,"Assessment, Authorization, and Monitoring",Plan of Action and Milestones,,base,,5.2.0
+ca-5.1,ca,"Assessment, Authorization, and Monitoring",Automation Support for Accuracy and Currency,ca-5,enhancement,,5.2.0
+ca-6,ca,"Assessment, Authorization, and Monitoring",Authorization,,base,,5.2.0
+ca-6.1,ca,"Assessment, Authorization, and Monitoring",Joint Authorization — Intra-organization,ca-6,enhancement,,5.2.0
+ca-6.2,ca,"Assessment, Authorization, and Monitoring",Joint Authorization — Inter-organization,ca-6,enhancement,,5.2.0
+ca-7,ca,"Assessment, Authorization, and Monitoring",Continuous Monitoring,,base,,5.2.0
+ca-7.1,ca,"Assessment, Authorization, and Monitoring",Independent Assessment,ca-7,enhancement,,5.2.0
+ca-7.2,ca,"Assessment, Authorization, and Monitoring",Types of Assessments,ca-7,enhancement,withdrawn,5.2.0
+ca-7.3,ca,"Assessment, Authorization, and Monitoring",Trend Analyses,ca-7,enhancement,,5.2.0
+ca-7.4,ca,"Assessment, Authorization, and Monitoring",Risk Monitoring,ca-7,enhancement,,5.2.0
+ca-7.5,ca,"Assessment, Authorization, and Monitoring",Consistency Analysis,ca-7,enhancement,,5.2.0
+ca-7.6,ca,"Assessment, Authorization, and Monitoring",Automation Support for Monitoring,ca-7,enhancement,,5.2.0
+ca-8,ca,"Assessment, Authorization, and Monitoring",Penetration Testing,,base,,5.2.0
+ca-8.1,ca,"Assessment, Authorization, and Monitoring",Independent Penetration Testing Agent or Team,ca-8,enhancement,,5.2.0
+ca-8.2,ca,"Assessment, Authorization, and Monitoring",Red Team Exercises,ca-8,enhancement,,5.2.0
+ca-8.3,ca,"Assessment, Authorization, and Monitoring",Facility Penetration Testing,ca-8,enhancement,,5.2.0
+ca-9,ca,"Assessment, Authorization, and Monitoring",Internal System Connections,,base,,5.2.0
+ca-9.1,ca,"Assessment, Authorization, and Monitoring",Compliance Checks,ca-9,enhancement,,5.2.0
+cm-1,cm,Configuration Management,Policy and Procedures,,base,,5.2.0
+cm-2,cm,Configuration Management,Baseline Configuration,,base,,5.2.0
+cm-2.1,cm,Configuration Management,Reviews and Updates,cm-2,enhancement,withdrawn,5.2.0
+cm-2.2,cm,Configuration Management,Automation Support for Accuracy and Currency,cm-2,enhancement,,5.2.0
+cm-2.3,cm,Configuration Management,Retention of Previous Configurations,cm-2,enhancement,,5.2.0
+cm-2.4,cm,Configuration Management,Unauthorized Software,cm-2,enhancement,withdrawn,5.2.0
+cm-2.5,cm,Configuration Management,Authorized Software,cm-2,enhancement,withdrawn,5.2.0
+cm-2.6,cm,Configuration Management,Development and Test Environments,cm-2,enhancement,,5.2.0
+cm-2.7,cm,Configuration Management,Configure Systems and Components for High-risk Areas,cm-2,enhancement,,5.2.0
+cm-3,cm,Configuration Management,Configuration Change Control,,base,,5.2.0
+cm-3.1,cm,Configuration Management,"Automated Documentation, Notification, and Prohibition of Changes",cm-3,enhancement,,5.2.0
+cm-3.2,cm,Configuration Management,"Testing, Validation, and Documentation of Changes",cm-3,enhancement,,5.2.0
+cm-3.3,cm,Configuration Management,Automated Change Implementation,cm-3,enhancement,,5.2.0
+cm-3.4,cm,Configuration Management,Security and Privacy Representatives,cm-3,enhancement,,5.2.0
+cm-3.5,cm,Configuration Management,Automated Security Response,cm-3,enhancement,,5.2.0
+cm-3.6,cm,Configuration Management,Cryptography Management,cm-3,enhancement,,5.2.0
+cm-3.7,cm,Configuration Management,Review System Changes,cm-3,enhancement,,5.2.0
+cm-3.8,cm,Configuration Management,Prevent or Restrict Configuration Changes,cm-3,enhancement,,5.2.0
+cm-4,cm,Configuration Management,Impact Analyses,,base,,5.2.0
+cm-4.1,cm,Configuration Management,Separate Test Environments,cm-4,enhancement,,5.2.0
+cm-4.2,cm,Configuration Management,Verification of Controls,cm-4,enhancement,,5.2.0
+cm-5,cm,Configuration Management,Access Restrictions for Change,,base,,5.2.0
+cm-5.1,cm,Configuration Management,Automated Access Enforcement and Audit Records,cm-5,enhancement,,5.2.0
+cm-5.2,cm,Configuration Management,Review System Changes,cm-5,enhancement,withdrawn,5.2.0
+cm-5.3,cm,Configuration Management,Signed Components,cm-5,enhancement,withdrawn,5.2.0
+cm-5.4,cm,Configuration Management,Dual Authorization,cm-5,enhancement,,5.2.0
+cm-5.5,cm,Configuration Management,Privilege Limitation for Production and Operation,cm-5,enhancement,,5.2.0
+cm-5.6,cm,Configuration Management,Limit Library Privileges,cm-5,enhancement,,5.2.0
+cm-5.7,cm,Configuration Management,Automatic Implementation of Security Safeguards,cm-5,enhancement,withdrawn,5.2.0
+cm-6,cm,Configuration Management,Configuration Settings,,base,,5.2.0
+cm-6.1,cm,Configuration Management,"Automated Management, Application, and Verification",cm-6,enhancement,,5.2.0
+cm-6.2,cm,Configuration Management,Respond to Unauthorized Changes,cm-6,enhancement,,5.2.0
+cm-6.3,cm,Configuration Management,Unauthorized Change Detection,cm-6,enhancement,withdrawn,5.2.0
+cm-6.4,cm,Configuration Management,Conformance Demonstration,cm-6,enhancement,withdrawn,5.2.0
+cm-7,cm,Configuration Management,Least Functionality,,base,,5.2.0
+cm-7.1,cm,Configuration Management,Periodic Review,cm-7,enhancement,,5.2.0
+cm-7.2,cm,Configuration Management,Prevent Program Execution,cm-7,enhancement,,5.2.0
+cm-7.3,cm,Configuration Management,Registration Compliance,cm-7,enhancement,,5.2.0
+cm-7.4,cm,Configuration Management,Unauthorized Software — Deny-by-exception,cm-7,enhancement,,5.2.0
+cm-7.5,cm,Configuration Management,Authorized Software — Allow-by-exception,cm-7,enhancement,,5.2.0
+cm-7.6,cm,Configuration Management,Confined Environments with Limited Privileges,cm-7,enhancement,,5.2.0
+cm-7.7,cm,Configuration Management,Code Execution in Protected Environments,cm-7,enhancement,,5.2.0
+cm-7.8,cm,Configuration Management,Binary or Machine Executable Code,cm-7,enhancement,,5.2.0
+cm-7.9,cm,Configuration Management,Prohibiting The Use of Unauthorized Hardware,cm-7,enhancement,,5.2.0
+cm-8,cm,Configuration Management,System Component Inventory,,base,,5.2.0
+cm-8.1,cm,Configuration Management,Updates During Installation and Removal,cm-8,enhancement,,5.2.0
+cm-8.2,cm,Configuration Management,Automated Maintenance,cm-8,enhancement,,5.2.0
+cm-8.3,cm,Configuration Management,Automated Unauthorized Component Detection,cm-8,enhancement,,5.2.0
+cm-8.4,cm,Configuration Management,Accountability Information,cm-8,enhancement,,5.2.0
+cm-8.5,cm,Configuration Management,No Duplicate Accounting of Components,cm-8,enhancement,withdrawn,5.2.0
+cm-8.6,cm,Configuration Management,Assessed Configurations and Approved Deviations,cm-8,enhancement,,5.2.0
+cm-8.7,cm,Configuration Management,Centralized Repository,cm-8,enhancement,,5.2.0
+cm-8.8,cm,Configuration Management,Automated Location Tracking,cm-8,enhancement,,5.2.0
+cm-8.9,cm,Configuration Management,Assignment of Components to Systems,cm-8,enhancement,,5.2.0
+cm-9,cm,Configuration Management,Configuration Management Plan,,base,,5.2.0
+cm-9.1,cm,Configuration Management,Assignment of Responsibility,cm-9,enhancement,,5.2.0
+cm-10,cm,Configuration Management,Software Usage Restrictions,,base,,5.2.0
+cm-10.1,cm,Configuration Management,Open-source Software,cm-10,enhancement,,5.2.0
+cm-11,cm,Configuration Management,User-installed Software,,base,,5.2.0
+cm-11.1,cm,Configuration Management,Alerts for Unauthorized Installations,cm-11,enhancement,withdrawn,5.2.0
+cm-11.2,cm,Configuration Management,Software Installation with Privileged Status,cm-11,enhancement,,5.2.0
+cm-11.3,cm,Configuration Management,Automated Enforcement and Monitoring,cm-11,enhancement,,5.2.0
+cm-12,cm,Configuration Management,Information Location,,base,,5.2.0
+cm-12.1,cm,Configuration Management,Automated Tools to Support Information Location,cm-12,enhancement,,5.2.0
+cm-13,cm,Configuration Management,Data Action Mapping,,base,,5.2.0
+cm-14,cm,Configuration Management,Signed Components,,base,,5.2.0
+cp-1,cp,Contingency Planning,Policy and Procedures,,base,,5.2.0
+cp-2,cp,Contingency Planning,Contingency Plan,,base,,5.2.0
+cp-2.1,cp,Contingency Planning,Coordinate with Related Plans,cp-2,enhancement,,5.2.0
+cp-2.2,cp,Contingency Planning,Capacity Planning,cp-2,enhancement,,5.2.0
+cp-2.3,cp,Contingency Planning,Resume Mission and Business Functions,cp-2,enhancement,,5.2.0
+cp-2.4,cp,Contingency Planning,Resume All Mission and Business Functions,cp-2,enhancement,withdrawn,5.2.0
+cp-2.5,cp,Contingency Planning,Continue Mission and Business Functions,cp-2,enhancement,,5.2.0
+cp-2.6,cp,Contingency Planning,Alternate Processing and Storage Sites,cp-2,enhancement,,5.2.0
+cp-2.7,cp,Contingency Planning,Coordinate with External Service Providers,cp-2,enhancement,,5.2.0
+cp-2.8,cp,Contingency Planning,Identify Critical Assets,cp-2,enhancement,,5.2.0
+cp-3,cp,Contingency Planning,Contingency Training,,base,,5.2.0
+cp-3.1,cp,Contingency Planning,Simulated Events,cp-3,enhancement,,5.2.0
+cp-3.2,cp,Contingency Planning,Mechanisms Used in Training Environments,cp-3,enhancement,,5.2.0
+cp-4,cp,Contingency Planning,Contingency Plan Testing,,base,,5.2.0
+cp-4.1,cp,Contingency Planning,Coordinate with Related Plans,cp-4,enhancement,,5.2.0
+cp-4.2,cp,Contingency Planning,Alternate Processing Site,cp-4,enhancement,,5.2.0
+cp-4.3,cp,Contingency Planning,Automated Testing,cp-4,enhancement,,5.2.0
+cp-4.4,cp,Contingency Planning,Full Recovery and Reconstitution,cp-4,enhancement,,5.2.0
+cp-4.5,cp,Contingency Planning,Self-challenge,cp-4,enhancement,,5.2.0
+cp-5,cp,Contingency Planning,Contingency Plan Update,,base,withdrawn,5.2.0
+cp-6,cp,Contingency Planning,Alternate Storage Site,,base,,5.2.0
+cp-6.1,cp,Contingency Planning,Separation from Primary Site,cp-6,enhancement,,5.2.0
+cp-6.2,cp,Contingency Planning,Recovery Time and Recovery Point Objectives,cp-6,enhancement,,5.2.0
+cp-6.3,cp,Contingency Planning,Accessibility,cp-6,enhancement,,5.2.0
+cp-7,cp,Contingency Planning,Alternate Processing Site,,base,,5.2.0
+cp-7.1,cp,Contingency Planning,Separation from Primary Site,cp-7,enhancement,,5.2.0
+cp-7.2,cp,Contingency Planning,Accessibility,cp-7,enhancement,,5.2.0
+cp-7.3,cp,Contingency Planning,Priority of Service,cp-7,enhancement,,5.2.0
+cp-7.4,cp,Contingency Planning,Preparation for Use,cp-7,enhancement,,5.2.0
+cp-7.5,cp,Contingency Planning,Equivalent Information Security Safeguards,cp-7,enhancement,withdrawn,5.2.0
+cp-7.6,cp,Contingency Planning,Inability to Return to Primary Site,cp-7,enhancement,,5.2.0
+cp-8,cp,Contingency Planning,Telecommunications Services,,base,,5.2.0
+cp-8.1,cp,Contingency Planning,Priority of Service Provisions,cp-8,enhancement,,5.2.0
+cp-8.2,cp,Contingency Planning,Single Points of Failure,cp-8,enhancement,,5.2.0
+cp-8.3,cp,Contingency Planning,Separation of Primary and Alternate Providers,cp-8,enhancement,,5.2.0
+cp-8.4,cp,Contingency Planning,Provider Contingency Plan,cp-8,enhancement,,5.2.0
+cp-8.5,cp,Contingency Planning,Alternate Telecommunication Service Testing,cp-8,enhancement,,5.2.0
+cp-9,cp,Contingency Planning,System Backup,,base,,5.2.0
+cp-9.1,cp,Contingency Planning,Testing for Reliability and Integrity,cp-9,enhancement,,5.2.0
+cp-9.2,cp,Contingency Planning,Test Restoration Using Sampling,cp-9,enhancement,,5.2.0
+cp-9.3,cp,Contingency Planning,Separate Storage for Critical Information,cp-9,enhancement,,5.2.0
+cp-9.4,cp,Contingency Planning,Protection from Unauthorized Modification,cp-9,enhancement,withdrawn,5.2.0
+cp-9.5,cp,Contingency Planning,Transfer to Alternate Storage Site,cp-9,enhancement,,5.2.0
+cp-9.6,cp,Contingency Planning,Redundant Secondary System,cp-9,enhancement,,5.2.0
+cp-9.7,cp,Contingency Planning,Dual Authorization for Deletion or Destruction,cp-9,enhancement,,5.2.0
+cp-9.8,cp,Contingency Planning,Cryptographic Protection,cp-9,enhancement,,5.2.0
+cp-10,cp,Contingency Planning,System Recovery and Reconstitution,,base,,5.2.0
+cp-10.1,cp,Contingency Planning,Contingency Plan Testing,cp-10,enhancement,withdrawn,5.2.0
+cp-10.2,cp,Contingency Planning,Transaction Recovery,cp-10,enhancement,,5.2.0
+cp-10.3,cp,Contingency Planning,Compensating Security Controls,cp-10,enhancement,withdrawn,5.2.0
+cp-10.4,cp,Contingency Planning,Restore Within Time Period,cp-10,enhancement,,5.2.0
+cp-10.5,cp,Contingency Planning,Failover Capability,cp-10,enhancement,withdrawn,5.2.0
+cp-10.6,cp,Contingency Planning,Component Protection,cp-10,enhancement,,5.2.0
+cp-11,cp,Contingency Planning,Alternate Communications Protocols,,base,,5.2.0
+cp-12,cp,Contingency Planning,Safe Mode,,base,,5.2.0
+cp-13,cp,Contingency Planning,Alternative Security Mechanisms,,base,,5.2.0
+ia-1,ia,Identification and Authentication,Policy and Procedures,,base,,5.2.0
+ia-2,ia,Identification and Authentication,Identification and Authentication (Organizational Users),,base,,5.2.0
+ia-2.1,ia,Identification and Authentication,Multi-factor Authentication to Privileged Accounts,ia-2,enhancement,,5.2.0
+ia-2.2,ia,Identification and Authentication,Multi-factor Authentication to Non-privileged Accounts,ia-2,enhancement,,5.2.0
+ia-2.3,ia,Identification and Authentication,Local Access to Privileged Accounts,ia-2,enhancement,withdrawn,5.2.0
+ia-2.4,ia,Identification and Authentication,Local Access to Non-privileged Accounts,ia-2,enhancement,withdrawn,5.2.0
+ia-2.5,ia,Identification and Authentication,Individual Authentication with Group Authentication,ia-2,enhancement,,5.2.0
+ia-2.6,ia,Identification and Authentication,Access to Accounts —separate Device,ia-2,enhancement,,5.2.0
+ia-2.7,ia,Identification and Authentication,Network Access to Non-privileged Accounts — Separate Device,ia-2,enhancement,withdrawn,5.2.0
+ia-2.8,ia,Identification and Authentication,Access to Accounts — Replay Resistant,ia-2,enhancement,,5.2.0
+ia-2.9,ia,Identification and Authentication,Network Access to Non-privileged Accounts — Replay Resistant,ia-2,enhancement,withdrawn,5.2.0
+ia-2.10,ia,Identification and Authentication,Single Sign-on,ia-2,enhancement,,5.2.0
+ia-2.11,ia,Identification and Authentication,Remote Access — Separate Device,ia-2,enhancement,withdrawn,5.2.0
+ia-2.12,ia,Identification and Authentication,Acceptance of PIV Credentials,ia-2,enhancement,,5.2.0
+ia-2.13,ia,Identification and Authentication,Out-of-band Authentication,ia-2,enhancement,,5.2.0
+ia-3,ia,Identification and Authentication,Device Identification and Authentication,,base,,5.2.0
+ia-3.1,ia,Identification and Authentication,Cryptographic Bidirectional Authentication,ia-3,enhancement,,5.2.0
+ia-3.2,ia,Identification and Authentication,Cryptographic Bidirectional Network Authentication,ia-3,enhancement,withdrawn,5.2.0
+ia-3.3,ia,Identification and Authentication,Dynamic Address Allocation,ia-3,enhancement,,5.2.0
+ia-3.4,ia,Identification and Authentication,Device Attestation,ia-3,enhancement,,5.2.0
+ia-4,ia,Identification and Authentication,Identifier Management,,base,,5.2.0
+ia-4.1,ia,Identification and Authentication,Prohibit Account Identifiers as Public Identifiers,ia-4,enhancement,,5.2.0
+ia-4.2,ia,Identification and Authentication,Supervisor Authorization,ia-4,enhancement,withdrawn,5.2.0
+ia-4.3,ia,Identification and Authentication,Multiple Forms of Certification,ia-4,enhancement,withdrawn,5.2.0
+ia-4.4,ia,Identification and Authentication,Identify User Status,ia-4,enhancement,,5.2.0
+ia-4.5,ia,Identification and Authentication,Dynamic Management,ia-4,enhancement,,5.2.0
+ia-4.6,ia,Identification and Authentication,Cross-organization Management,ia-4,enhancement,,5.2.0
+ia-4.7,ia,Identification and Authentication,In-person Registration,ia-4,enhancement,withdrawn,5.2.0
+ia-4.8,ia,Identification and Authentication,Pairwise Pseudonymous Identifiers,ia-4,enhancement,,5.2.0
+ia-4.9,ia,Identification and Authentication,Attribute Maintenance and Protection,ia-4,enhancement,,5.2.0
+ia-5,ia,Identification and Authentication,Authenticator Management,,base,,5.2.0
+ia-5.1,ia,Identification and Authentication,Password-based Authentication,ia-5,enhancement,,5.2.0
+ia-5.2,ia,Identification and Authentication,Public Key-based Authentication,ia-5,enhancement,,5.2.0
+ia-5.3,ia,Identification and Authentication,In-person or Trusted External Party Registration,ia-5,enhancement,withdrawn,5.2.0
+ia-5.4,ia,Identification and Authentication,Automated Support for Password Strength Determination,ia-5,enhancement,withdrawn,5.2.0
+ia-5.5,ia,Identification and Authentication,Change Authenticators Prior to Delivery,ia-5,enhancement,,5.2.0
+ia-5.6,ia,Identification and Authentication,Protection of Authenticators,ia-5,enhancement,,5.2.0
+ia-5.7,ia,Identification and Authentication,No Embedded Unencrypted Static Authenticators,ia-5,enhancement,,5.2.0
+ia-5.8,ia,Identification and Authentication,Multiple System Accounts,ia-5,enhancement,,5.2.0
+ia-5.9,ia,Identification and Authentication,Federated Credential Management,ia-5,enhancement,,5.2.0
+ia-5.10,ia,Identification and Authentication,Dynamic Credential Binding,ia-5,enhancement,,5.2.0
+ia-5.11,ia,Identification and Authentication,Hardware Token-based Authentication,ia-5,enhancement,withdrawn,5.2.0
+ia-5.12,ia,Identification and Authentication,Biometric Authentication Performance,ia-5,enhancement,,5.2.0
+ia-5.13,ia,Identification and Authentication,Expiration of Cached Authenticators,ia-5,enhancement,,5.2.0
+ia-5.14,ia,Identification and Authentication,Managing Content of PKI Trust Stores,ia-5,enhancement,,5.2.0
+ia-5.15,ia,Identification and Authentication,GSA-approved Products and Services,ia-5,enhancement,,5.2.0
+ia-5.16,ia,Identification and Authentication,In-person or Trusted External Party Authenticator Issuance,ia-5,enhancement,,5.2.0
+ia-5.17,ia,Identification and Authentication,Presentation Attack Detection for Biometric Authenticators,ia-5,enhancement,,5.2.0
+ia-5.18,ia,Identification and Authentication,Password Managers,ia-5,enhancement,,5.2.0
+ia-6,ia,Identification and Authentication,Authentication Feedback,,base,,5.2.0
+ia-7,ia,Identification and Authentication,Cryptographic Module Authentication,,base,,5.2.0
+ia-8,ia,Identification and Authentication,Identification and Authentication (Non-organizational Users),,base,,5.2.0
+ia-8.1,ia,Identification and Authentication,Acceptance of PIV Credentials from Other Agencies,ia-8,enhancement,,5.2.0
+ia-8.2,ia,Identification and Authentication,Acceptance of External Authenticators,ia-8,enhancement,,5.2.0
+ia-8.3,ia,Identification and Authentication,Use of FICAM-approved Products,ia-8,enhancement,withdrawn,5.2.0
+ia-8.4,ia,Identification and Authentication,Use of Defined Profiles,ia-8,enhancement,,5.2.0
+ia-8.5,ia,Identification and Authentication,Acceptance of PIV-I Credentials,ia-8,enhancement,,5.2.0
+ia-8.6,ia,Identification and Authentication,Disassociability,ia-8,enhancement,,5.2.0
+ia-9,ia,Identification and Authentication,Service Identification and Authentication,,base,,5.2.0
+ia-9.1,ia,Identification and Authentication,Information Exchange,ia-9,enhancement,withdrawn,5.2.0
+ia-9.2,ia,Identification and Authentication,Transmission of Decisions,ia-9,enhancement,withdrawn,5.2.0
+ia-10,ia,Identification and Authentication,Adaptive Authentication,,base,,5.2.0
+ia-11,ia,Identification and Authentication,Re-authentication,,base,,5.2.0
+ia-12,ia,Identification and Authentication,Identity Proofing,,base,,5.2.0
+ia-12.1,ia,Identification and Authentication,Supervisor Authorization,ia-12,enhancement,,5.2.0
+ia-12.2,ia,Identification and Authentication,Identity Evidence,ia-12,enhancement,,5.2.0
+ia-12.3,ia,Identification and Authentication,Identity Evidence Validation and Verification,ia-12,enhancement,,5.2.0
+ia-12.4,ia,Identification and Authentication,In-person Validation and Verification,ia-12,enhancement,,5.2.0
+ia-12.5,ia,Identification and Authentication,Address Confirmation,ia-12,enhancement,,5.2.0
+ia-12.6,ia,Identification and Authentication,Accept Externally-proofed Identities,ia-12,enhancement,,5.2.0
+ia-13,ia,Identification and Authentication,Identity Providers and Authorization Servers,,base,,5.2.0
+ia-13.1,ia,Identification and Authentication,Protection of Cryptographic Keys,ia-13,enhancement,,5.2.0
+ia-13.2,ia,Identification and Authentication,Verification of Identity Assertions and Access Tokens,ia-13,enhancement,,5.2.0
+ia-13.3,ia,Identification and Authentication,Token Management,ia-13,enhancement,,5.2.0
+ir-1,ir,Incident Response,Policy and Procedures,,base,,5.2.0
+ir-2,ir,Incident Response,Incident Response Training,,base,,5.2.0
+ir-2.1,ir,Incident Response,Simulated Events,ir-2,enhancement,,5.2.0
+ir-2.2,ir,Incident Response,Automated Training Environments,ir-2,enhancement,,5.2.0
+ir-2.3,ir,Incident Response,Breach,ir-2,enhancement,,5.2.0
+ir-3,ir,Incident Response,Incident Response Testing,,base,,5.2.0
+ir-3.1,ir,Incident Response,Automated Testing,ir-3,enhancement,,5.2.0
+ir-3.2,ir,Incident Response,Coordination with Related Plans,ir-3,enhancement,,5.2.0
+ir-3.3,ir,Incident Response,Continuous Improvement,ir-3,enhancement,,5.2.0
+ir-4,ir,Incident Response,Incident Handling,,base,,5.2.0
+ir-4.1,ir,Incident Response,Automated Incident Handling Processes,ir-4,enhancement,,5.2.0
+ir-4.2,ir,Incident Response,Dynamic Reconfiguration,ir-4,enhancement,,5.2.0
+ir-4.3,ir,Incident Response,Continuity of Operations,ir-4,enhancement,,5.2.0
+ir-4.4,ir,Incident Response,Information Correlation,ir-4,enhancement,,5.2.0
+ir-4.5,ir,Incident Response,Automatic Disabling of System,ir-4,enhancement,,5.2.0
+ir-4.6,ir,Incident Response,Insider Threats,ir-4,enhancement,,5.2.0
+ir-4.7,ir,Incident Response,Insider Threats — Intra-organization Coordination,ir-4,enhancement,,5.2.0
+ir-4.8,ir,Incident Response,Correlation with External Organizations,ir-4,enhancement,,5.2.0
+ir-4.9,ir,Incident Response,Dynamic Response Capability,ir-4,enhancement,,5.2.0
+ir-4.10,ir,Incident Response,Supply Chain Coordination,ir-4,enhancement,,5.2.0
+ir-4.11,ir,Incident Response,Integrated Incident Response Team,ir-4,enhancement,,5.2.0
+ir-4.12,ir,Incident Response,Malicious Code and Forensic Analysis,ir-4,enhancement,,5.2.0
+ir-4.13,ir,Incident Response,Behavior Analysis,ir-4,enhancement,,5.2.0
+ir-4.14,ir,Incident Response,Security Operations Center,ir-4,enhancement,,5.2.0
+ir-4.15,ir,Incident Response,Public Relations and Reputation Repair,ir-4,enhancement,,5.2.0
+ir-5,ir,Incident Response,Incident Monitoring,,base,,5.2.0
+ir-5.1,ir,Incident Response,"Automated Tracking, Data Collection, and Analysis",ir-5,enhancement,,5.2.0
+ir-6,ir,Incident Response,Incident Reporting,,base,,5.2.0
+ir-6.1,ir,Incident Response,Automated Reporting,ir-6,enhancement,,5.2.0
+ir-6.2,ir,Incident Response,Vulnerabilities Related to Incidents,ir-6,enhancement,,5.2.0
+ir-6.3,ir,Incident Response,Supply Chain Coordination,ir-6,enhancement,,5.2.0
+ir-7,ir,Incident Response,Incident Response Assistance,,base,,5.2.0
+ir-7.1,ir,Incident Response,Automation Support for Availability of Information and Support,ir-7,enhancement,,5.2.0
+ir-7.2,ir,Incident Response,Coordination with External Providers,ir-7,enhancement,,5.2.0
+ir-8,ir,Incident Response,Incident Response Plan,,base,,5.2.0
+ir-8.1,ir,Incident Response,Breaches,ir-8,enhancement,,5.2.0
+ir-9,ir,Incident Response,Information Spillage Response,,base,,5.2.0
+ir-9.1,ir,Incident Response,Responsible Personnel,ir-9,enhancement,withdrawn,5.2.0
+ir-9.2,ir,Incident Response,Training,ir-9,enhancement,,5.2.0
+ir-9.3,ir,Incident Response,Post-spill Operations,ir-9,enhancement,,5.2.0
+ir-9.4,ir,Incident Response,Exposure to Unauthorized Personnel,ir-9,enhancement,,5.2.0
+ir-10,ir,Incident Response,Integrated Information Security Analysis Team,,base,withdrawn,5.2.0
+ma-1,ma,Maintenance,Policy and Procedures,,base,,5.2.0
+ma-2,ma,Maintenance,Controlled Maintenance,,base,,5.2.0
+ma-2.1,ma,Maintenance,Record Content,ma-2,enhancement,withdrawn,5.2.0
+ma-2.2,ma,Maintenance,Automated Maintenance Activities,ma-2,enhancement,,5.2.0
+ma-3,ma,Maintenance,Maintenance Tools,,base,,5.2.0
+ma-3.1,ma,Maintenance,Inspect Tools,ma-3,enhancement,,5.2.0
+ma-3.2,ma,Maintenance,Inspect Media,ma-3,enhancement,,5.2.0
+ma-3.3,ma,Maintenance,Prevent Unauthorized Removal,ma-3,enhancement,,5.2.0
+ma-3.4,ma,Maintenance,Restricted Tool Use,ma-3,enhancement,,5.2.0
+ma-3.5,ma,Maintenance,Execution with Privilege,ma-3,enhancement,,5.2.0
+ma-3.6,ma,Maintenance,Software Updates and Patches,ma-3,enhancement,,5.2.0
+ma-4,ma,Maintenance,Nonlocal Maintenance,,base,,5.2.0
+ma-4.1,ma,Maintenance,Logging and Review,ma-4,enhancement,,5.2.0
+ma-4.2,ma,Maintenance,Document Nonlocal Maintenance,ma-4,enhancement,withdrawn,5.2.0
+ma-4.3,ma,Maintenance,Comparable Security and Sanitization,ma-4,enhancement,,5.2.0
+ma-4.4,ma,Maintenance,Authentication and Separation of Maintenance Sessions,ma-4,enhancement,,5.2.0
+ma-4.5,ma,Maintenance,Approvals and Notifications,ma-4,enhancement,,5.2.0
+ma-4.6,ma,Maintenance,Cryptographic Protection,ma-4,enhancement,,5.2.0
+ma-4.7,ma,Maintenance,Disconnect Verification,ma-4,enhancement,,5.2.0
+ma-5,ma,Maintenance,Maintenance Personnel,,base,,5.2.0
+ma-5.1,ma,Maintenance,Individuals Without Appropriate Access,ma-5,enhancement,,5.2.0
+ma-5.2,ma,Maintenance,Security Clearances for Classified Systems,ma-5,enhancement,,5.2.0
+ma-5.3,ma,Maintenance,Citizenship Requirements for Classified Systems,ma-5,enhancement,,5.2.0
+ma-5.4,ma,Maintenance,Foreign Nationals,ma-5,enhancement,,5.2.0
+ma-5.5,ma,Maintenance,Non-system Maintenance,ma-5,enhancement,,5.2.0
+ma-6,ma,Maintenance,Timely Maintenance,,base,,5.2.0
+ma-6.1,ma,Maintenance,Preventive Maintenance,ma-6,enhancement,,5.2.0
+ma-6.2,ma,Maintenance,Predictive Maintenance,ma-6,enhancement,,5.2.0
+ma-6.3,ma,Maintenance,Automated Support for Predictive Maintenance,ma-6,enhancement,,5.2.0
+ma-7,ma,Maintenance,Field Maintenance,,base,,5.2.0
+mp-1,mp,Media Protection,Policy and Procedures,,base,,5.2.0
+mp-2,mp,Media Protection,Media Access,,base,,5.2.0
+mp-2.1,mp,Media Protection,Automated Restricted Access,mp-2,enhancement,withdrawn,5.2.0
+mp-2.2,mp,Media Protection,Cryptographic Protection,mp-2,enhancement,withdrawn,5.2.0
+mp-3,mp,Media Protection,Media Marking,,base,,5.2.0
+mp-4,mp,Media Protection,Media Storage,,base,,5.2.0
+mp-4.1,mp,Media Protection,Cryptographic Protection,mp-4,enhancement,withdrawn,5.2.0
+mp-4.2,mp,Media Protection,Automated Restricted Access,mp-4,enhancement,,5.2.0
+mp-5,mp,Media Protection,Media Transport,,base,,5.2.0
+mp-5.1,mp,Media Protection,Protection Outside of Controlled Areas,mp-5,enhancement,withdrawn,5.2.0
+mp-5.2,mp,Media Protection,Documentation of Activities,mp-5,enhancement,withdrawn,5.2.0
+mp-5.3,mp,Media Protection,Custodians,mp-5,enhancement,,5.2.0
+mp-5.4,mp,Media Protection,Cryptographic Protection,mp-5,enhancement,withdrawn,5.2.0
+mp-6,mp,Media Protection,Media Sanitization,,base,,5.2.0
+mp-6.1,mp,Media Protection,"Review, Approve, Track, Document, and Verify",mp-6,enhancement,,5.2.0
+mp-6.2,mp,Media Protection,Equipment Testing,mp-6,enhancement,,5.2.0
+mp-6.3,mp,Media Protection,Nondestructive Techniques,mp-6,enhancement,,5.2.0
+mp-6.4,mp,Media Protection,Controlled Unclassified Information,mp-6,enhancement,withdrawn,5.2.0
+mp-6.5,mp,Media Protection,Classified Information,mp-6,enhancement,withdrawn,5.2.0
+mp-6.6,mp,Media Protection,Media Destruction,mp-6,enhancement,withdrawn,5.2.0
+mp-6.7,mp,Media Protection,Dual Authorization,mp-6,enhancement,,5.2.0
+mp-6.8,mp,Media Protection,Remote Purging or Wiping of Information,mp-6,enhancement,,5.2.0
+mp-7,mp,Media Protection,Media Use,,base,,5.2.0
+mp-7.1,mp,Media Protection,Prohibit Use Without Owner,mp-7,enhancement,withdrawn,5.2.0
+mp-7.2,mp,Media Protection,Prohibit Use of Sanitization-resistant Media,mp-7,enhancement,,5.2.0
+mp-8,mp,Media Protection,Media Downgrading,,base,,5.2.0
+mp-8.1,mp,Media Protection,Documentation of Process,mp-8,enhancement,,5.2.0
+mp-8.2,mp,Media Protection,Equipment Testing,mp-8,enhancement,,5.2.0
+mp-8.3,mp,Media Protection,Controlled Unclassified Information,mp-8,enhancement,,5.2.0
+mp-8.4,mp,Media Protection,Classified Information,mp-8,enhancement,,5.2.0
+pe-1,pe,Physical and Environmental Protection,Policy and Procedures,,base,,5.2.0
+pe-2,pe,Physical and Environmental Protection,Physical Access Authorizations,,base,,5.2.0
+pe-2.1,pe,Physical and Environmental Protection,Access by Position or Role,pe-2,enhancement,,5.2.0
+pe-2.2,pe,Physical and Environmental Protection,Two Forms of Identification,pe-2,enhancement,,5.2.0
+pe-2.3,pe,Physical and Environmental Protection,Restrict Unescorted Access,pe-2,enhancement,,5.2.0
+pe-3,pe,Physical and Environmental Protection,Physical Access Control,,base,,5.2.0
+pe-3.1,pe,Physical and Environmental Protection,System Access,pe-3,enhancement,,5.2.0
+pe-3.2,pe,Physical and Environmental Protection,Facility and Systems,pe-3,enhancement,,5.2.0
+pe-3.3,pe,Physical and Environmental Protection,Continuous Guards,pe-3,enhancement,,5.2.0
+pe-3.4,pe,Physical and Environmental Protection,Lockable Casings,pe-3,enhancement,,5.2.0
+pe-3.5,pe,Physical and Environmental Protection,Tamper Protection,pe-3,enhancement,,5.2.0
+pe-3.6,pe,Physical and Environmental Protection,Facility Penetration Testing,pe-3,enhancement,withdrawn,5.2.0
+pe-3.7,pe,Physical and Environmental Protection,Physical Barriers,pe-3,enhancement,,5.2.0
+pe-3.8,pe,Physical and Environmental Protection,Access Control Vestibules,pe-3,enhancement,,5.2.0
+pe-4,pe,Physical and Environmental Protection,Access Control for Transmission,,base,,5.2.0
+pe-5,pe,Physical and Environmental Protection,Access Control for Output Devices,,base,,5.2.0
+pe-5.1,pe,Physical and Environmental Protection,Access to Output by Authorized Individuals,pe-5,enhancement,withdrawn,5.2.0
+pe-5.2,pe,Physical and Environmental Protection,Link to Individual Identity,pe-5,enhancement,,5.2.0
+pe-5.3,pe,Physical and Environmental Protection,Marking Output Devices,pe-5,enhancement,withdrawn,5.2.0
+pe-6,pe,Physical and Environmental Protection,Monitoring Physical Access,,base,,5.2.0
+pe-6.1,pe,Physical and Environmental Protection,Intrusion Alarms and Surveillance Equipment,pe-6,enhancement,,5.2.0
+pe-6.2,pe,Physical and Environmental Protection,Automated Intrusion Recognition and Responses,pe-6,enhancement,,5.2.0
+pe-6.3,pe,Physical and Environmental Protection,Video Surveillance,pe-6,enhancement,,5.2.0
+pe-6.4,pe,Physical and Environmental Protection,Monitoring Physical Access to Systems,pe-6,enhancement,,5.2.0
+pe-7,pe,Physical and Environmental Protection,Visitor Control,,base,withdrawn,5.2.0
+pe-8,pe,Physical and Environmental Protection,Visitor Access Records,,base,,5.2.0
+pe-8.1,pe,Physical and Environmental Protection,Automated Records Maintenance and Review,pe-8,enhancement,,5.2.0
+pe-8.2,pe,Physical and Environmental Protection,Physical Access Records,pe-8,enhancement,withdrawn,5.2.0
+pe-8.3,pe,Physical and Environmental Protection,Limit Personally Identifiable Information Elements,pe-8,enhancement,,5.2.0
+pe-9,pe,Physical and Environmental Protection,Power Equipment and Cabling,,base,,5.2.0
+pe-9.1,pe,Physical and Environmental Protection,Redundant Cabling,pe-9,enhancement,,5.2.0
+pe-9.2,pe,Physical and Environmental Protection,Automatic Voltage Controls,pe-9,enhancement,,5.2.0
+pe-10,pe,Physical and Environmental Protection,Emergency Shutoff,,base,,5.2.0
+pe-10.1,pe,Physical and Environmental Protection,Accidental and Unauthorized Activation,pe-10,enhancement,withdrawn,5.2.0
+pe-11,pe,Physical and Environmental Protection,Emergency Power,,base,,5.2.0
+pe-11.1,pe,Physical and Environmental Protection,Alternate Power Supply — Minimal Operational Capability,pe-11,enhancement,,5.2.0
+pe-11.2,pe,Physical and Environmental Protection,Alternate Power Supply — Self-contained,pe-11,enhancement,,5.2.0
+pe-12,pe,Physical and Environmental Protection,Emergency Lighting,,base,,5.2.0
+pe-12.1,pe,Physical and Environmental Protection,Essential Mission and Business Functions,pe-12,enhancement,,5.2.0
+pe-13,pe,Physical and Environmental Protection,Fire Protection,,base,,5.2.0
+pe-13.1,pe,Physical and Environmental Protection,Detection Systems — Automatic Activation and Notification,pe-13,enhancement,,5.2.0
+pe-13.2,pe,Physical and Environmental Protection,Suppression Systems — Automatic Activation and Notification,pe-13,enhancement,,5.2.0
+pe-13.3,pe,Physical and Environmental Protection,Automatic Fire Suppression,pe-13,enhancement,withdrawn,5.2.0
+pe-13.4,pe,Physical and Environmental Protection,Inspections,pe-13,enhancement,,5.2.0
+pe-14,pe,Physical and Environmental Protection,Environmental Controls,,base,,5.2.0
+pe-14.1,pe,Physical and Environmental Protection,Automatic Controls,pe-14,enhancement,,5.2.0
+pe-14.2,pe,Physical and Environmental Protection,Monitoring with Alarms and Notifications,pe-14,enhancement,,5.2.0
+pe-15,pe,Physical and Environmental Protection,Water Damage Protection,,base,,5.2.0
+pe-15.1,pe,Physical and Environmental Protection,Automation Support,pe-15,enhancement,,5.2.0
+pe-16,pe,Physical and Environmental Protection,Delivery and Removal,,base,,5.2.0
+pe-17,pe,Physical and Environmental Protection,Alternate Work Site,,base,,5.2.0
+pe-18,pe,Physical and Environmental Protection,Location of System Components,,base,,5.2.0
+pe-18.1,pe,Physical and Environmental Protection,Facility Site,pe-18,enhancement,withdrawn,5.2.0
+pe-19,pe,Physical and Environmental Protection,Information Leakage,,base,,5.2.0
+pe-19.1,pe,Physical and Environmental Protection,National Emissions Policies and Procedures,pe-19,enhancement,,5.2.0
+pe-20,pe,Physical and Environmental Protection,Asset Monitoring and Tracking,,base,,5.2.0
+pe-21,pe,Physical and Environmental Protection,Electromagnetic Pulse Protection,,base,,5.2.0
+pe-22,pe,Physical and Environmental Protection,Component Marking,,base,,5.2.0
+pe-23,pe,Physical and Environmental Protection,Facility Location,,base,,5.2.0
+pl-1,pl,Planning,Policy and Procedures,,base,,5.2.0
+pl-2,pl,Planning,System Security and Privacy Plans,,base,,5.2.0
+pl-2.1,pl,Planning,Concept of Operations,pl-2,enhancement,withdrawn,5.2.0
+pl-2.2,pl,Planning,Functional Architecture,pl-2,enhancement,withdrawn,5.2.0
+pl-2.3,pl,Planning,Plan and Coordinate with Other Organizational Entities,pl-2,enhancement,withdrawn,5.2.0
+pl-3,pl,Planning,System Security Plan Update,,base,withdrawn,5.2.0
+pl-4,pl,Planning,Rules of Behavior,,base,,5.2.0
+pl-4.1,pl,Planning,Social Media and External Site/Application Usage Restrictions,pl-4,enhancement,,5.2.0
+pl-5,pl,Planning,Privacy Impact Assessment,,base,withdrawn,5.2.0
+pl-6,pl,Planning,Security-related Activity Planning,,base,withdrawn,5.2.0
+pl-7,pl,Planning,Concept of Operations,,base,,5.2.0
+pl-8,pl,Planning,Security and Privacy Architectures,,base,,5.2.0
+pl-8.1,pl,Planning,Defense in Depth,pl-8,enhancement,,5.2.0
+pl-8.2,pl,Planning,Supplier Diversity,pl-8,enhancement,,5.2.0
+pl-9,pl,Planning,Central Management,,base,,5.2.0
+pl-10,pl,Planning,Baseline Selection,,base,,5.2.0
+pl-11,pl,Planning,Baseline Tailoring,,base,,5.2.0
+pm-1,pm,Program Management,Information Security Program Plan,,base,,5.2.0
+pm-2,pm,Program Management,Information Security Program Leadership Role,,base,,5.2.0
+pm-3,pm,Program Management,Information Security and Privacy Resources,,base,,5.2.0
+pm-4,pm,Program Management,Plan of Action and Milestones Process,,base,,5.2.0
+pm-5,pm,Program Management,System Inventory,,base,,5.2.0
+pm-5.1,pm,Program Management,Inventory of Personally Identifiable Information,pm-5,enhancement,,5.2.0
+pm-6,pm,Program Management,Measures of Performance,,base,,5.2.0
+pm-7,pm,Program Management,Enterprise Architecture,,base,,5.2.0
+pm-7.1,pm,Program Management,Offloading,pm-7,enhancement,,5.2.0
+pm-8,pm,Program Management,Critical Infrastructure Plan,,base,,5.2.0
+pm-9,pm,Program Management,Risk Management Strategy,,base,,5.2.0
+pm-10,pm,Program Management,Authorization Process,,base,,5.2.0
+pm-11,pm,Program Management,Mission and Business Process Definition,,base,,5.2.0
+pm-12,pm,Program Management,Insider Threat Program,,base,,5.2.0
+pm-13,pm,Program Management,Security and Privacy Workforce,,base,,5.2.0
+pm-14,pm,Program Management,"Testing, Training, and Monitoring",,base,,5.2.0
+pm-15,pm,Program Management,Security and Privacy Groups and Associations,,base,,5.2.0
+pm-16,pm,Program Management,Threat Awareness Program,,base,,5.2.0
+pm-16.1,pm,Program Management,Automated Means for Sharing Threat Intelligence,pm-16,enhancement,,5.2.0
+pm-17,pm,Program Management,Protecting Controlled Unclassified Information on External Systems,,base,,5.2.0
+pm-18,pm,Program Management,Privacy Program Plan,,base,,5.2.0
+pm-19,pm,Program Management,Privacy Program Leadership Role,,base,,5.2.0
+pm-20,pm,Program Management,Dissemination of Privacy Program Information,,base,,5.2.0
+pm-20.1,pm,Program Management,"Privacy Policies on Websites, Applications, and Digital Services",pm-20,enhancement,,5.2.0
+pm-21,pm,Program Management,Accounting of Disclosures,,base,,5.2.0
+pm-22,pm,Program Management,Personally Identifiable Information Quality Management,,base,,5.2.0
+pm-23,pm,Program Management,Data Governance Body,,base,,5.2.0
+pm-24,pm,Program Management,Data Integrity Board,,base,,5.2.0
+pm-25,pm,Program Management,"Minimization of Personally Identifiable Information Used in Testing, Training, and Research",,base,,5.2.0
+pm-26,pm,Program Management,Complaint Management,,base,,5.2.0
+pm-27,pm,Program Management,Privacy Reporting,,base,,5.2.0
+pm-28,pm,Program Management,Risk Framing,,base,,5.2.0
+pm-29,pm,Program Management,Risk Management Program Leadership Roles,,base,,5.2.0
+pm-30,pm,Program Management,Supply Chain Risk Management Strategy,,base,,5.2.0
+pm-30.1,pm,Program Management,Suppliers of Critical or Mission-essential Items,pm-30,enhancement,,5.2.0
+pm-31,pm,Program Management,Continuous Monitoring Strategy,,base,,5.2.0
+pm-32,pm,Program Management,Purposing,,base,,5.2.0
+ps-1,ps,Personnel Security,Policy and Procedures,,base,,5.2.0
+ps-2,ps,Personnel Security,Position Risk Designation,,base,,5.2.0
+ps-3,ps,Personnel Security,Personnel Screening,,base,,5.2.0
+ps-3.1,ps,Personnel Security,Classified Information,ps-3,enhancement,,5.2.0
+ps-3.2,ps,Personnel Security,Formal Indoctrination,ps-3,enhancement,,5.2.0
+ps-3.3,ps,Personnel Security,Information Requiring Special Protective Measures,ps-3,enhancement,,5.2.0
+ps-3.4,ps,Personnel Security,Citizenship Requirements,ps-3,enhancement,,5.2.0
+ps-4,ps,Personnel Security,Personnel Termination,,base,,5.2.0
+ps-4.1,ps,Personnel Security,Post-employment Requirements,ps-4,enhancement,,5.2.0
+ps-4.2,ps,Personnel Security,Automated Actions,ps-4,enhancement,,5.2.0
+ps-5,ps,Personnel Security,Personnel Transfer,,base,,5.2.0
+ps-6,ps,Personnel Security,Access Agreements,,base,,5.2.0
+ps-6.1,ps,Personnel Security,Information Requiring Special Protection,ps-6,enhancement,withdrawn,5.2.0
+ps-6.2,ps,Personnel Security,Classified Information Requiring Special Protection,ps-6,enhancement,,5.2.0
+ps-6.3,ps,Personnel Security,Post-employment Requirements,ps-6,enhancement,,5.2.0
+ps-7,ps,Personnel Security,External Personnel Security,,base,,5.2.0
+ps-8,ps,Personnel Security,Personnel Sanctions,,base,,5.2.0
+ps-9,ps,Personnel Security,Position Descriptions,,base,,5.2.0
+pt-1,pt,Personally Identifiable Information Processing and Transparency,Policy and Procedures,,base,,5.2.0
+pt-2,pt,Personally Identifiable Information Processing and Transparency,Authority to Process Personally Identifiable Information,,base,,5.2.0
+pt-2.1,pt,Personally Identifiable Information Processing and Transparency,Data Tagging,pt-2,enhancement,,5.2.0
+pt-2.2,pt,Personally Identifiable Information Processing and Transparency,Automation,pt-2,enhancement,,5.2.0
+pt-3,pt,Personally Identifiable Information Processing and Transparency,Personally Identifiable Information Processing Purposes,,base,,5.2.0
+pt-3.1,pt,Personally Identifiable Information Processing and Transparency,Data Tagging,pt-3,enhancement,,5.2.0
+pt-3.2,pt,Personally Identifiable Information Processing and Transparency,Automation,pt-3,enhancement,,5.2.0
+pt-4,pt,Personally Identifiable Information Processing and Transparency,Consent,,base,,5.2.0
+pt-4.1,pt,Personally Identifiable Information Processing and Transparency,Tailored Consent,pt-4,enhancement,,5.2.0
+pt-4.2,pt,Personally Identifiable Information Processing and Transparency,Just-in-time Consent,pt-4,enhancement,,5.2.0
+pt-4.3,pt,Personally Identifiable Information Processing and Transparency,Revocation,pt-4,enhancement,,5.2.0
+pt-5,pt,Personally Identifiable Information Processing and Transparency,Privacy Notice,,base,,5.2.0
+pt-5.1,pt,Personally Identifiable Information Processing and Transparency,Just-in-time Notice,pt-5,enhancement,,5.2.0
+pt-5.2,pt,Personally Identifiable Information Processing and Transparency,Privacy Act Statements,pt-5,enhancement,,5.2.0
+pt-6,pt,Personally Identifiable Information Processing and Transparency,System of Records Notice,,base,,5.2.0
+pt-6.1,pt,Personally Identifiable Information Processing and Transparency,Routine Uses,pt-6,enhancement,,5.2.0
+pt-6.2,pt,Personally Identifiable Information Processing and Transparency,Exemption Rules,pt-6,enhancement,,5.2.0
+pt-7,pt,Personally Identifiable Information Processing and Transparency,Specific Categories of Personally Identifiable Information,,base,,5.2.0
+pt-7.1,pt,Personally Identifiable Information Processing and Transparency,Social Security Numbers,pt-7,enhancement,,5.2.0
+pt-7.2,pt,Personally Identifiable Information Processing and Transparency,First Amendment Information,pt-7,enhancement,,5.2.0
+pt-8,pt,Personally Identifiable Information Processing and Transparency,Computer Matching Requirements,,base,,5.2.0
+ra-1,ra,Risk Assessment,Policy and Procedures,,base,,5.2.0
+ra-2,ra,Risk Assessment,Security Categorization,,base,,5.2.0
+ra-2.1,ra,Risk Assessment,Impact-level Prioritization,ra-2,enhancement,,5.2.0
+ra-3,ra,Risk Assessment,Risk Assessment,,base,,5.2.0
+ra-3.1,ra,Risk Assessment,Supply Chain Risk Assessment,ra-3,enhancement,,5.2.0
+ra-3.2,ra,Risk Assessment,Use of All-source Intelligence,ra-3,enhancement,,5.2.0
+ra-3.3,ra,Risk Assessment,Dynamic Threat Awareness,ra-3,enhancement,,5.2.0
+ra-3.4,ra,Risk Assessment,Predictive Cyber Analytics,ra-3,enhancement,,5.2.0
+ra-4,ra,Risk Assessment,Risk Assessment Update,,base,withdrawn,5.2.0
+ra-5,ra,Risk Assessment,Vulnerability Monitoring and Scanning,,base,,5.2.0
+ra-5.1,ra,Risk Assessment,Update Tool Capability,ra-5,enhancement,withdrawn,5.2.0
+ra-5.2,ra,Risk Assessment,Update Vulnerabilities to Be Scanned,ra-5,enhancement,,5.2.0
+ra-5.3,ra,Risk Assessment,Breadth and Depth of Coverage,ra-5,enhancement,,5.2.0
+ra-5.4,ra,Risk Assessment,Discoverable Information,ra-5,enhancement,,5.2.0
+ra-5.5,ra,Risk Assessment,Privileged Access,ra-5,enhancement,,5.2.0
+ra-5.6,ra,Risk Assessment,Automated Trend Analyses,ra-5,enhancement,,5.2.0
+ra-5.7,ra,Risk Assessment,Automated Detection and Notification of Unauthorized Components,ra-5,enhancement,withdrawn,5.2.0
+ra-5.8,ra,Risk Assessment,Review Historic Audit Logs,ra-5,enhancement,,5.2.0
+ra-5.9,ra,Risk Assessment,Penetration Testing and Analyses,ra-5,enhancement,withdrawn,5.2.0
+ra-5.10,ra,Risk Assessment,Correlate Scanning Information,ra-5,enhancement,,5.2.0
+ra-5.11,ra,Risk Assessment,Public Disclosure Program,ra-5,enhancement,,5.2.0
+ra-6,ra,Risk Assessment,Technical Surveillance Countermeasures Survey,,base,,5.2.0
+ra-7,ra,Risk Assessment,Risk Response,,base,,5.2.0
+ra-8,ra,Risk Assessment,Privacy Impact Assessments,,base,,5.2.0
+ra-9,ra,Risk Assessment,Criticality Analysis,,base,,5.2.0
+ra-10,ra,Risk Assessment,Threat Hunting,,base,,5.2.0
+sa-1,sa,System and Services Acquisition,Policy and Procedures,,base,,5.2.0
+sa-2,sa,System and Services Acquisition,Allocation of Resources,,base,,5.2.0
+sa-3,sa,System and Services Acquisition,System Development Life Cycle,,base,,5.2.0
+sa-3.1,sa,System and Services Acquisition,Manage Preproduction Environment,sa-3,enhancement,,5.2.0
+sa-3.2,sa,System and Services Acquisition,Use of Live or Operational Data,sa-3,enhancement,,5.2.0
+sa-3.3,sa,System and Services Acquisition,Technology Refresh,sa-3,enhancement,,5.2.0
+sa-4,sa,System and Services Acquisition,Acquisition Process,,base,,5.2.0
+sa-4.1,sa,System and Services Acquisition,Functional Properties of Controls,sa-4,enhancement,,5.2.0
+sa-4.2,sa,System and Services Acquisition,Design and Implementation Information for Controls,sa-4,enhancement,,5.2.0
+sa-4.3,sa,System and Services Acquisition,"Development Methods, Techniques, and Practices",sa-4,enhancement,,5.2.0
+sa-4.4,sa,System and Services Acquisition,Assignment of Components to Systems,sa-4,enhancement,withdrawn,5.2.0
+sa-4.5,sa,System and Services Acquisition,"System, Component, and Service Configurations",sa-4,enhancement,,5.2.0
+sa-4.6,sa,System and Services Acquisition,Use of Information Assurance Products,sa-4,enhancement,,5.2.0
+sa-4.7,sa,System and Services Acquisition,NIAP-approved Protection Profiles ,sa-4,enhancement,,5.2.0
+sa-4.8,sa,System and Services Acquisition,Continuous Monitoring Plan for Controls,sa-4,enhancement,,5.2.0
+sa-4.9,sa,System and Services Acquisition,"Functions, Ports, Protocols, and Services in Use",sa-4,enhancement,,5.2.0
+sa-4.10,sa,System and Services Acquisition,Use of Approved PIV Products,sa-4,enhancement,,5.2.0
+sa-4.11,sa,System and Services Acquisition,System of Records,sa-4,enhancement,,5.2.0
+sa-4.12,sa,System and Services Acquisition,Data Ownership,sa-4,enhancement,,5.2.0
+sa-5,sa,System and Services Acquisition,System Documentation,,base,,5.2.0
+sa-5.1,sa,System and Services Acquisition,Functional Properties of Security Controls,sa-5,enhancement,withdrawn,5.2.0
+sa-5.2,sa,System and Services Acquisition,Security-relevant External System Interfaces,sa-5,enhancement,withdrawn,5.2.0
+sa-5.3,sa,System and Services Acquisition,High-level Design,sa-5,enhancement,withdrawn,5.2.0
+sa-5.4,sa,System and Services Acquisition,Low-level Design,sa-5,enhancement,withdrawn,5.2.0
+sa-5.5,sa,System and Services Acquisition,Source Code,sa-5,enhancement,withdrawn,5.2.0
+sa-6,sa,System and Services Acquisition,Software Usage Restrictions,,base,withdrawn,5.2.0
+sa-7,sa,System and Services Acquisition,User-installed Software,,base,withdrawn,5.2.0
+sa-8,sa,System and Services Acquisition,Security and Privacy Engineering Principles,,base,,5.2.0
+sa-8.1,sa,System and Services Acquisition,Clear Abstractions,sa-8,enhancement,,5.2.0
+sa-8.2,sa,System and Services Acquisition,Least Common Mechanism,sa-8,enhancement,,5.2.0
+sa-8.3,sa,System and Services Acquisition,Modularity and Layering,sa-8,enhancement,,5.2.0
+sa-8.4,sa,System and Services Acquisition,Partially Ordered Dependencies,sa-8,enhancement,,5.2.0
+sa-8.5,sa,System and Services Acquisition,Efficiently Mediated Access,sa-8,enhancement,,5.2.0
+sa-8.6,sa,System and Services Acquisition,Minimized Sharing,sa-8,enhancement,,5.2.0
+sa-8.7,sa,System and Services Acquisition,Reduced Complexity,sa-8,enhancement,,5.2.0
+sa-8.8,sa,System and Services Acquisition,Secure Evolvability,sa-8,enhancement,,5.2.0
+sa-8.9,sa,System and Services Acquisition,Trusted Components,sa-8,enhancement,,5.2.0
+sa-8.10,sa,System and Services Acquisition,Hierarchical Trust,sa-8,enhancement,,5.2.0
+sa-8.11,sa,System and Services Acquisition,Inverse Modification Threshold,sa-8,enhancement,,5.2.0
+sa-8.12,sa,System and Services Acquisition,Hierarchical Protection,sa-8,enhancement,,5.2.0
+sa-8.13,sa,System and Services Acquisition,Minimized Security Elements,sa-8,enhancement,,5.2.0
+sa-8.14,sa,System and Services Acquisition,Least Privilege,sa-8,enhancement,,5.2.0
+sa-8.15,sa,System and Services Acquisition,Predicate Permission,sa-8,enhancement,,5.2.0
+sa-8.16,sa,System and Services Acquisition,Self-reliant Trustworthiness,sa-8,enhancement,,5.2.0
+sa-8.17,sa,System and Services Acquisition,Secure Distributed Composition,sa-8,enhancement,,5.2.0
+sa-8.18,sa,System and Services Acquisition,Trusted Communications Channels,sa-8,enhancement,,5.2.0
+sa-8.19,sa,System and Services Acquisition,Continuous Protection,sa-8,enhancement,,5.2.0
+sa-8.20,sa,System and Services Acquisition,Secure Metadata Management,sa-8,enhancement,,5.2.0
+sa-8.21,sa,System and Services Acquisition,Self-analysis,sa-8,enhancement,,5.2.0
+sa-8.22,sa,System and Services Acquisition,Accountability and Traceability,sa-8,enhancement,,5.2.0
+sa-8.23,sa,System and Services Acquisition,Secure Defaults,sa-8,enhancement,,5.2.0
+sa-8.24,sa,System and Services Acquisition,Secure Failure and Recovery,sa-8,enhancement,,5.2.0
+sa-8.25,sa,System and Services Acquisition,Economic Security,sa-8,enhancement,,5.2.0
+sa-8.26,sa,System and Services Acquisition,Performance Security,sa-8,enhancement,,5.2.0
+sa-8.27,sa,System and Services Acquisition,Human Factored Security,sa-8,enhancement,,5.2.0
+sa-8.28,sa,System and Services Acquisition,Acceptable Security,sa-8,enhancement,,5.2.0
+sa-8.29,sa,System and Services Acquisition,Repeatable and Documented Procedures,sa-8,enhancement,,5.2.0
+sa-8.30,sa,System and Services Acquisition,Procedural Rigor,sa-8,enhancement,,5.2.0
+sa-8.31,sa,System and Services Acquisition,Secure System Modification,sa-8,enhancement,,5.2.0
+sa-8.32,sa,System and Services Acquisition,Sufficient Documentation,sa-8,enhancement,,5.2.0
+sa-8.33,sa,System and Services Acquisition,Minimization,sa-8,enhancement,,5.2.0
+sa-9,sa,System and Services Acquisition,External System Services,,base,,5.2.0
+sa-9.1,sa,System and Services Acquisition,Risk Assessments and Organizational Approvals,sa-9,enhancement,,5.2.0
+sa-9.2,sa,System and Services Acquisition,"Identification of Functions, Ports, Protocols, and Services",sa-9,enhancement,,5.2.0
+sa-9.3,sa,System and Services Acquisition,Establish and Maintain Trust Relationship with Providers,sa-9,enhancement,,5.2.0
+sa-9.4,sa,System and Services Acquisition,Consistent Interests of Consumers and Providers,sa-9,enhancement,,5.2.0
+sa-9.5,sa,System and Services Acquisition,"Processing, Storage, and Service Location",sa-9,enhancement,,5.2.0
+sa-9.6,sa,System and Services Acquisition,Organization-controlled Cryptographic Keys,sa-9,enhancement,,5.2.0
+sa-9.7,sa,System and Services Acquisition,Organization-controlled Integrity Checking,sa-9,enhancement,,5.2.0
+sa-9.8,sa,System and Services Acquisition,Processing and Storage Location — U.S. Jurisdiction,sa-9,enhancement,,5.2.0
+sa-10,sa,System and Services Acquisition,Developer Configuration Management,,base,,5.2.0
+sa-10.1,sa,System and Services Acquisition,Software and Firmware Integrity Verification,sa-10,enhancement,,5.2.0
+sa-10.2,sa,System and Services Acquisition,Alternative Configuration Management Processes,sa-10,enhancement,,5.2.0
+sa-10.3,sa,System and Services Acquisition,Hardware Integrity Verification,sa-10,enhancement,,5.2.0
+sa-10.4,sa,System and Services Acquisition,Trusted Generation,sa-10,enhancement,,5.2.0
+sa-10.5,sa,System and Services Acquisition,Mapping Integrity for Version Control,sa-10,enhancement,,5.2.0
+sa-10.6,sa,System and Services Acquisition,Trusted Distribution,sa-10,enhancement,,5.2.0
+sa-10.7,sa,System and Services Acquisition,Security and Privacy Representatives,sa-10,enhancement,,5.2.0
+sa-11,sa,System and Services Acquisition,Developer Testing and Evaluation,,base,,5.2.0
+sa-11.1,sa,System and Services Acquisition,Static Code Analysis,sa-11,enhancement,,5.2.0
+sa-11.2,sa,System and Services Acquisition,Threat Modeling and Vulnerability Analyses,sa-11,enhancement,,5.2.0
+sa-11.3,sa,System and Services Acquisition,Independent Verification of Assessment Plans and Evidence,sa-11,enhancement,,5.2.0
+sa-11.4,sa,System and Services Acquisition,Manual Code Reviews,sa-11,enhancement,,5.2.0
+sa-11.5,sa,System and Services Acquisition,Penetration Testing,sa-11,enhancement,,5.2.0
+sa-11.6,sa,System and Services Acquisition,Attack Surface Reviews,sa-11,enhancement,,5.2.0
+sa-11.7,sa,System and Services Acquisition,Verify Scope of Testing and Evaluation,sa-11,enhancement,,5.2.0
+sa-11.8,sa,System and Services Acquisition,Dynamic Code Analysis,sa-11,enhancement,,5.2.0
+sa-11.9,sa,System and Services Acquisition,Interactive Application Security Testing,sa-11,enhancement,,5.2.0
+sa-12,sa,System and Services Acquisition,Supply Chain Protection,,base,withdrawn,5.2.0
+sa-12.1,sa,System and Services Acquisition,Acquisition Strategies / Tools / Methods,sa-12,enhancement,withdrawn,5.2.0
+sa-12.2,sa,System and Services Acquisition,Supplier Reviews,sa-12,enhancement,withdrawn,5.2.0
+sa-12.3,sa,System and Services Acquisition,Trusted Shipping and Warehousing,sa-12,enhancement,withdrawn,5.2.0
+sa-12.4,sa,System and Services Acquisition,Diversity of Suppliers,sa-12,enhancement,withdrawn,5.2.0
+sa-12.5,sa,System and Services Acquisition,Limitation of Harm,sa-12,enhancement,withdrawn,5.2.0
+sa-12.6,sa,System and Services Acquisition,Minimizing Procurement Time,sa-12,enhancement,withdrawn,5.2.0
+sa-12.7,sa,System and Services Acquisition,Assessments Prior to Selection / Acceptance / Update,sa-12,enhancement,withdrawn,5.2.0
+sa-12.8,sa,System and Services Acquisition,Use of All-source Intelligence,sa-12,enhancement,withdrawn,5.2.0
+sa-12.9,sa,System and Services Acquisition,Operations Security,sa-12,enhancement,withdrawn,5.2.0
+sa-12.10,sa,System and Services Acquisition,Validate as Genuine and Not Altered,sa-12,enhancement,withdrawn,5.2.0
+sa-12.11,sa,System and Services Acquisition,"Penetration Testing / Analysis of Elements, Processes, and Actors",sa-12,enhancement,withdrawn,5.2.0
+sa-12.12,sa,System and Services Acquisition,Inter-organizational Agreements,sa-12,enhancement,withdrawn,5.2.0
+sa-12.13,sa,System and Services Acquisition,Critical Information System Components,sa-12,enhancement,withdrawn,5.2.0
+sa-12.14,sa,System and Services Acquisition,Identity and Traceability,sa-12,enhancement,withdrawn,5.2.0
+sa-12.15,sa,System and Services Acquisition,Processes to Address Weaknesses or Deficiencies,sa-12,enhancement,withdrawn,5.2.0
+sa-13,sa,System and Services Acquisition,Trustworthiness,,base,withdrawn,5.2.0
+sa-14,sa,System and Services Acquisition,Criticality Analysis,,base,withdrawn,5.2.0
+sa-14.1,sa,System and Services Acquisition,Critical Components with No Viable Alternative Sourcing,sa-14,enhancement,withdrawn,5.2.0
+sa-15,sa,System and Services Acquisition,"Development Process, Standards, and Tools",,base,,5.2.0
+sa-15.1,sa,System and Services Acquisition,Quality Metrics,sa-15,enhancement,,5.2.0
+sa-15.2,sa,System and Services Acquisition,Security and Privacy Tracking Tools,sa-15,enhancement,,5.2.0
+sa-15.3,sa,System and Services Acquisition,Criticality Analysis,sa-15,enhancement,,5.2.0
+sa-15.4,sa,System and Services Acquisition,Threat Modeling and Vulnerability Analysis,sa-15,enhancement,withdrawn,5.2.0
+sa-15.5,sa,System and Services Acquisition,Attack Surface Reduction,sa-15,enhancement,,5.2.0
+sa-15.6,sa,System and Services Acquisition,Continuous Improvement,sa-15,enhancement,,5.2.0
+sa-15.7,sa,System and Services Acquisition,Automated Vulnerability Analysis,sa-15,enhancement,,5.2.0
+sa-15.8,sa,System and Services Acquisition,Reuse of Threat and Vulnerability Information,sa-15,enhancement,,5.2.0
+sa-15.9,sa,System and Services Acquisition,Use of Live Data,sa-15,enhancement,withdrawn,5.2.0
+sa-15.10,sa,System and Services Acquisition,Incident Response Plan,sa-15,enhancement,,5.2.0
+sa-15.11,sa,System and Services Acquisition,Archive System or Component,sa-15,enhancement,,5.2.0
+sa-15.12,sa,System and Services Acquisition,Minimize Personally Identifiable Information,sa-15,enhancement,,5.2.0
+sa-15.13,sa,System and Services Acquisition,Logging Syntax,sa-15,enhancement,,5.2.0
+sa-16,sa,System and Services Acquisition,Developer-provided Training,,base,,5.2.0
+sa-17,sa,System and Services Acquisition,Developer Security and Privacy Architecture and Design,,base,,5.2.0
+sa-17.1,sa,System and Services Acquisition,Formal Policy Model,sa-17,enhancement,,5.2.0
+sa-17.2,sa,System and Services Acquisition,Security-relevant Components,sa-17,enhancement,,5.2.0
+sa-17.3,sa,System and Services Acquisition,Formal Correspondence,sa-17,enhancement,,5.2.0
+sa-17.4,sa,System and Services Acquisition,Informal Correspondence,sa-17,enhancement,,5.2.0
+sa-17.5,sa,System and Services Acquisition,Conceptually Simple Design,sa-17,enhancement,,5.2.0
+sa-17.6,sa,System and Services Acquisition,Structure for Testing,sa-17,enhancement,,5.2.0
+sa-17.7,sa,System and Services Acquisition,Structure for Least Privilege,sa-17,enhancement,,5.2.0
+sa-17.8,sa,System and Services Acquisition,Orchestration,sa-17,enhancement,,5.2.0
+sa-17.9,sa,System and Services Acquisition,Design Diversity,sa-17,enhancement,,5.2.0
+sa-18,sa,System and Services Acquisition,Tamper Resistance and Detection,,base,withdrawn,5.2.0
+sa-18.1,sa,System and Services Acquisition,Multiple Phases of System Development Life Cycle,sa-18,enhancement,withdrawn,5.2.0
+sa-18.2,sa,System and Services Acquisition,Inspection of Systems or Components,sa-18,enhancement,withdrawn,5.2.0
+sa-19,sa,System and Services Acquisition,Component Authenticity,,base,withdrawn,5.2.0
+sa-19.1,sa,System and Services Acquisition,Anti-counterfeit Training,sa-19,enhancement,withdrawn,5.2.0
+sa-19.2,sa,System and Services Acquisition,Configuration Control for Component Service and Repair,sa-19,enhancement,withdrawn,5.2.0
+sa-19.3,sa,System and Services Acquisition,Component Disposal,sa-19,enhancement,withdrawn,5.2.0
+sa-19.4,sa,System and Services Acquisition,Anti-counterfeit Scanning,sa-19,enhancement,withdrawn,5.2.0
+sa-20,sa,System and Services Acquisition,Customized Development of Critical Components,,base,,5.2.0
+sa-21,sa,System and Services Acquisition,Developer Screening,,base,,5.2.0
+sa-21.1,sa,System and Services Acquisition,Validation of Screening,sa-21,enhancement,withdrawn,5.2.0
+sa-22,sa,System and Services Acquisition,Unsupported System Components,,base,,5.2.0
+sa-22.1,sa,System and Services Acquisition,Alternative Sources for Continued Support,sa-22,enhancement,withdrawn,5.2.0
+sa-23,sa,System and Services Acquisition,Specialization,,base,,5.2.0
+sa-24,sa,System and Services Acquisition,Design For Cyber Resiliency,,base,,5.2.0
+sc-1,sc,System and Communications Protection,Policy and Procedures,,base,,5.2.0
+sc-2,sc,System and Communications Protection,Separation of System and User Functionality,,base,,5.2.0
+sc-2.1,sc,System and Communications Protection,Interfaces for Non-privileged Users,sc-2,enhancement,,5.2.0
+sc-2.2,sc,System and Communications Protection,Disassociability,sc-2,enhancement,,5.2.0
+sc-3,sc,System and Communications Protection,Security Function Isolation,,base,,5.2.0
+sc-3.1,sc,System and Communications Protection,Hardware Separation,sc-3,enhancement,,5.2.0
+sc-3.2,sc,System and Communications Protection,Access and Flow Control Functions,sc-3,enhancement,,5.2.0
+sc-3.3,sc,System and Communications Protection,Minimize Nonsecurity Functionality,sc-3,enhancement,,5.2.0
+sc-3.4,sc,System and Communications Protection,Module Coupling and Cohesiveness,sc-3,enhancement,,5.2.0
+sc-3.5,sc,System and Communications Protection,Layered Structures,sc-3,enhancement,,5.2.0
+sc-4,sc,System and Communications Protection,Information in Shared System Resources,,base,,5.2.0
+sc-4.1,sc,System and Communications Protection,Security Levels,sc-4,enhancement,withdrawn,5.2.0
+sc-4.2,sc,System and Communications Protection,Multilevel or Periods Processing,sc-4,enhancement,,5.2.0
+sc-5,sc,System and Communications Protection,Denial-of-service Protection,,base,,5.2.0
+sc-5.1,sc,System and Communications Protection,Restrict Ability to Attack Other Systems,sc-5,enhancement,,5.2.0
+sc-5.2,sc,System and Communications Protection,"Capacity, Bandwidth, and Redundancy",sc-5,enhancement,,5.2.0
+sc-5.3,sc,System and Communications Protection,Detection and Monitoring,sc-5,enhancement,,5.2.0
+sc-6,sc,System and Communications Protection,Resource Availability,,base,,5.2.0
+sc-7,sc,System and Communications Protection,Boundary Protection,,base,,5.2.0
+sc-7.1,sc,System and Communications Protection,Physically Separated Subnetworks,sc-7,enhancement,withdrawn,5.2.0
+sc-7.2,sc,System and Communications Protection,Public Access,sc-7,enhancement,withdrawn,5.2.0
+sc-7.3,sc,System and Communications Protection,Access Points,sc-7,enhancement,,5.2.0
+sc-7.4,sc,System and Communications Protection,External Telecommunications Services,sc-7,enhancement,,5.2.0
+sc-7.5,sc,System and Communications Protection,Deny by Default — Allow by Exception,sc-7,enhancement,,5.2.0
+sc-7.6,sc,System and Communications Protection,Response to Recognized Failures,sc-7,enhancement,withdrawn,5.2.0
+sc-7.7,sc,System and Communications Protection,Split Tunneling for Remote Devices,sc-7,enhancement,,5.2.0
+sc-7.8,sc,System and Communications Protection,Route Traffic to Authenticated Proxy Servers,sc-7,enhancement,,5.2.0
+sc-7.9,sc,System and Communications Protection,Restrict Threatening Outgoing Communications Traffic,sc-7,enhancement,,5.2.0
+sc-7.10,sc,System and Communications Protection,Prevent Exfiltration,sc-7,enhancement,,5.2.0
+sc-7.11,sc,System and Communications Protection,Restrict Incoming Communications Traffic,sc-7,enhancement,,5.2.0
+sc-7.12,sc,System and Communications Protection,Host-based Protection,sc-7,enhancement,,5.2.0
+sc-7.13,sc,System and Communications Protection,"Isolation of Security Tools, Mechanisms, and Support Components",sc-7,enhancement,,5.2.0
+sc-7.14,sc,System and Communications Protection,Protect Against Unauthorized Physical Connections,sc-7,enhancement,,5.2.0
+sc-7.15,sc,System and Communications Protection,Networked Privileged Accesses,sc-7,enhancement,,5.2.0
+sc-7.16,sc,System and Communications Protection,Prevent Discovery of System Components,sc-7,enhancement,,5.2.0
+sc-7.17,sc,System and Communications Protection,Automated Enforcement of Protocol Formats,sc-7,enhancement,,5.2.0
+sc-7.18,sc,System and Communications Protection,Fail Secure,sc-7,enhancement,,5.2.0
+sc-7.19,sc,System and Communications Protection,Block Communication from Non-organizationally Configured Hosts,sc-7,enhancement,,5.2.0
+sc-7.20,sc,System and Communications Protection,Dynamic Isolation and Segregation,sc-7,enhancement,,5.2.0
+sc-7.21,sc,System and Communications Protection,Isolation of System Components,sc-7,enhancement,,5.2.0
+sc-7.22,sc,System and Communications Protection,Separate Subnets for Connecting to Different Security Domains,sc-7,enhancement,,5.2.0
+sc-7.23,sc,System and Communications Protection,Disable Sender Feedback on Protocol Validation Failure,sc-7,enhancement,,5.2.0
+sc-7.24,sc,System and Communications Protection,Personally Identifiable Information,sc-7,enhancement,,5.2.0
+sc-7.25,sc,System and Communications Protection,Unclassified National Security System Connections,sc-7,enhancement,,5.2.0
+sc-7.26,sc,System and Communications Protection,Classified National Security System Connections,sc-7,enhancement,,5.2.0
+sc-7.27,sc,System and Communications Protection,Unclassified Non-national Security System Connections,sc-7,enhancement,,5.2.0
+sc-7.28,sc,System and Communications Protection,Connections to Public Networks,sc-7,enhancement,,5.2.0
+sc-7.29,sc,System and Communications Protection,Separate Subnets to Isolate Functions,sc-7,enhancement,,5.2.0
+sc-8,sc,System and Communications Protection,Transmission Confidentiality and Integrity,,base,,5.2.0
+sc-8.1,sc,System and Communications Protection,Cryptographic Protection,sc-8,enhancement,,5.2.0
+sc-8.2,sc,System and Communications Protection,Pre- and Post-transmission Handling,sc-8,enhancement,,5.2.0
+sc-8.3,sc,System and Communications Protection,Cryptographic Protection for Message Externals,sc-8,enhancement,,5.2.0
+sc-8.4,sc,System and Communications Protection,Conceal or Randomize Communications,sc-8,enhancement,,5.2.0
+sc-8.5,sc,System and Communications Protection,Protected Distribution System,sc-8,enhancement,,5.2.0
+sc-9,sc,System and Communications Protection,Transmission Confidentiality,,base,withdrawn,5.2.0
+sc-10,sc,System and Communications Protection,Network Disconnect,,base,,5.2.0
+sc-11,sc,System and Communications Protection,Trusted Path,,base,,5.2.0
+sc-11.1,sc,System and Communications Protection,Irrefutable Communications Path,sc-11,enhancement,,5.2.0
+sc-12,sc,System and Communications Protection,Cryptographic Key Establishment and Management,,base,,5.2.0
+sc-12.1,sc,System and Communications Protection,Availability,sc-12,enhancement,,5.2.0
+sc-12.2,sc,System and Communications Protection,Symmetric Keys,sc-12,enhancement,,5.2.0
+sc-12.3,sc,System and Communications Protection,Asymmetric Keys,sc-12,enhancement,,5.2.0
+sc-12.4,sc,System and Communications Protection,PKI Certificates,sc-12,enhancement,withdrawn,5.2.0
+sc-12.5,sc,System and Communications Protection,PKI Certificates / Hardware Tokens,sc-12,enhancement,withdrawn,5.2.0
+sc-12.6,sc,System and Communications Protection,Physical Control of Keys,sc-12,enhancement,,5.2.0
+sc-13,sc,System and Communications Protection,Cryptographic Protection,,base,,5.2.0
+sc-13.1,sc,System and Communications Protection,FIPS-validated Cryptography,sc-13,enhancement,withdrawn,5.2.0
+sc-13.2,sc,System and Communications Protection,NSA-approved Cryptography,sc-13,enhancement,withdrawn,5.2.0
+sc-13.3,sc,System and Communications Protection,Individuals Without Formal Access Approvals,sc-13,enhancement,withdrawn,5.2.0
+sc-13.4,sc,System and Communications Protection,Digital Signatures,sc-13,enhancement,withdrawn,5.2.0
+sc-14,sc,System and Communications Protection,Public Access Protections,,base,withdrawn,5.2.0
+sc-15,sc,System and Communications Protection,Collaborative Computing Devices and Applications,,base,,5.2.0
+sc-15.1,sc,System and Communications Protection,Physical or Logical Disconnect,sc-15,enhancement,,5.2.0
+sc-15.2,sc,System and Communications Protection,Blocking Inbound and Outbound Communications Traffic,sc-15,enhancement,withdrawn,5.2.0
+sc-15.3,sc,System and Communications Protection,Disabling and Removal in Secure Work Areas,sc-15,enhancement,,5.2.0
+sc-15.4,sc,System and Communications Protection,Explicitly Indicate Current Participants,sc-15,enhancement,,5.2.0
+sc-16,sc,System and Communications Protection,Transmission of Security and Privacy Attributes,,base,,5.2.0
+sc-16.1,sc,System and Communications Protection,Integrity Verification,sc-16,enhancement,,5.2.0
+sc-16.2,sc,System and Communications Protection,Anti-spoofing Mechanisms,sc-16,enhancement,,5.2.0
+sc-16.3,sc,System and Communications Protection,Cryptographic Binding,sc-16,enhancement,,5.2.0
+sc-17,sc,System and Communications Protection,Public Key Infrastructure Certificates,,base,,5.2.0
+sc-18,sc,System and Communications Protection,Mobile Code,,base,,5.2.0
+sc-18.1,sc,System and Communications Protection,Identify Unacceptable Code and Take Corrective Actions,sc-18,enhancement,,5.2.0
+sc-18.2,sc,System and Communications Protection,"Acquisition, Development, and Use",sc-18,enhancement,,5.2.0
+sc-18.3,sc,System and Communications Protection,Prevent Downloading and Execution,sc-18,enhancement,,5.2.0
+sc-18.4,sc,System and Communications Protection,Prevent Automatic Execution,sc-18,enhancement,,5.2.0
+sc-18.5,sc,System and Communications Protection,Allow Execution Only in Confined Environments,sc-18,enhancement,,5.2.0
+sc-19,sc,System and Communications Protection,Voice Over Internet Protocol,,base,withdrawn,5.2.0
+sc-20,sc,System and Communications Protection,Secure Name/Address Resolution Service (Authoritative Source),,base,,5.2.0
+sc-20.1,sc,System and Communications Protection,Child Subspaces,sc-20,enhancement,withdrawn,5.2.0
+sc-20.2,sc,System and Communications Protection,Data Origin and Integrity,sc-20,enhancement,,5.2.0
+sc-21,sc,System and Communications Protection,Secure Name/Address Resolution Service (Recursive or Caching Resolver),,base,,5.2.0
+sc-21.1,sc,System and Communications Protection,Data Origin and Integrity,sc-21,enhancement,withdrawn,5.2.0
+sc-22,sc,System and Communications Protection,Architecture and Provisioning for Name/Address Resolution Service,,base,,5.2.0
+sc-23,sc,System and Communications Protection,Session Authenticity,,base,,5.2.0
+sc-23.1,sc,System and Communications Protection,Invalidate Session Identifiers at Logout,sc-23,enhancement,,5.2.0
+sc-23.2,sc,System and Communications Protection,User-initiated Logouts and Message Displays,sc-23,enhancement,withdrawn,5.2.0
+sc-23.3,sc,System and Communications Protection,Unique System-generated Session Identifiers,sc-23,enhancement,,5.2.0
+sc-23.4,sc,System and Communications Protection,Unique Session Identifiers with Randomization,sc-23,enhancement,withdrawn,5.2.0
+sc-23.5,sc,System and Communications Protection,Allowed Certificate Authorities,sc-23,enhancement,,5.2.0
+sc-24,sc,System and Communications Protection,Fail in Known State,,base,,5.2.0
+sc-25,sc,System and Communications Protection,Thin Nodes,,base,,5.2.0
+sc-26,sc,System and Communications Protection,Decoys,,base,,5.2.0
+sc-26.1,sc,System and Communications Protection,Detection of Malicious Code,sc-26,enhancement,withdrawn,5.2.0
+sc-27,sc,System and Communications Protection,Platform-independent Applications,,base,,5.2.0
+sc-28,sc,System and Communications Protection,Protection of Information at Rest,,base,,5.2.0
+sc-28.1,sc,System and Communications Protection,Cryptographic Protection,sc-28,enhancement,,5.2.0
+sc-28.2,sc,System and Communications Protection,Offline Storage,sc-28,enhancement,,5.2.0
+sc-28.3,sc,System and Communications Protection,Cryptographic Keys,sc-28,enhancement,,5.2.0
+sc-29,sc,System and Communications Protection,Heterogeneity,,base,,5.2.0
+sc-29.1,sc,System and Communications Protection,Virtualization Techniques,sc-29,enhancement,,5.2.0
+sc-30,sc,System and Communications Protection,Concealment and Misdirection,,base,,5.2.0
+sc-30.1,sc,System and Communications Protection,Virtualization Techniques,sc-30,enhancement,withdrawn,5.2.0
+sc-30.2,sc,System and Communications Protection,Randomness,sc-30,enhancement,,5.2.0
+sc-30.3,sc,System and Communications Protection,Change Processing and Storage Locations,sc-30,enhancement,,5.2.0
+sc-30.4,sc,System and Communications Protection,Misleading Information,sc-30,enhancement,,5.2.0
+sc-30.5,sc,System and Communications Protection,Concealment of System Components,sc-30,enhancement,,5.2.0
+sc-31,sc,System and Communications Protection,Covert Channel Analysis,,base,,5.2.0
+sc-31.1,sc,System and Communications Protection,Test Covert Channels for Exploitability,sc-31,enhancement,,5.2.0
+sc-31.2,sc,System and Communications Protection,Maximum Bandwidth,sc-31,enhancement,,5.2.0
+sc-31.3,sc,System and Communications Protection,Measure Bandwidth in Operational Environments,sc-31,enhancement,,5.2.0
+sc-32,sc,System and Communications Protection,System Partitioning,,base,,5.2.0
+sc-32.1,sc,System and Communications Protection,Separate Physical Domains for Privileged Functions,sc-32,enhancement,,5.2.0
+sc-33,sc,System and Communications Protection,Transmission Preparation Integrity,,base,withdrawn,5.2.0
+sc-34,sc,System and Communications Protection,Non-modifiable Executable Programs,,base,,5.2.0
+sc-34.1,sc,System and Communications Protection,No Writable Storage,sc-34,enhancement,,5.2.0
+sc-34.2,sc,System and Communications Protection,Integrity Protection on Read-only Media,sc-34,enhancement,,5.2.0
+sc-34.3,sc,System and Communications Protection,Hardware-based Protection,sc-34,enhancement,withdrawn,5.2.0
+sc-35,sc,System and Communications Protection,External Malicious Code Identification,,base,,5.2.0
+sc-36,sc,System and Communications Protection,Distributed Processing and Storage,,base,,5.2.0
+sc-36.1,sc,System and Communications Protection,Polling Techniques,sc-36,enhancement,,5.2.0
+sc-36.2,sc,System and Communications Protection,Synchronization,sc-36,enhancement,,5.2.0
+sc-37,sc,System and Communications Protection,Out-of-band Channels,,base,,5.2.0
+sc-37.1,sc,System and Communications Protection,Ensure Delivery and Transmission,sc-37,enhancement,,5.2.0
+sc-38,sc,System and Communications Protection,Operations Security,,base,,5.2.0
+sc-39,sc,System and Communications Protection,Process Isolation,,base,,5.2.0
+sc-39.1,sc,System and Communications Protection,Hardware Separation,sc-39,enhancement,,5.2.0
+sc-39.2,sc,System and Communications Protection,Separate Execution Domain Per Thread,sc-39,enhancement,,5.2.0
+sc-40,sc,System and Communications Protection,Wireless Link Protection,,base,,5.2.0
+sc-40.1,sc,System and Communications Protection,Electromagnetic Interference,sc-40,enhancement,,5.2.0
+sc-40.2,sc,System and Communications Protection,Reduce Detection Potential,sc-40,enhancement,,5.2.0
+sc-40.3,sc,System and Communications Protection,Imitative or Manipulative Communications Deception,sc-40,enhancement,,5.2.0
+sc-40.4,sc,System and Communications Protection,Signal Parameter Identification,sc-40,enhancement,,5.2.0
+sc-41,sc,System and Communications Protection,Port and I/O Device Access,,base,,5.2.0
+sc-42,sc,System and Communications Protection,Sensor Capability and Data,,base,,5.2.0
+sc-42.1,sc,System and Communications Protection,Reporting to Authorized Individuals or Roles,sc-42,enhancement,,5.2.0
+sc-42.2,sc,System and Communications Protection,Authorized Use,sc-42,enhancement,,5.2.0
+sc-42.3,sc,System and Communications Protection,Prohibit Use of Devices,sc-42,enhancement,withdrawn,5.2.0
+sc-42.4,sc,System and Communications Protection,Notice of Collection,sc-42,enhancement,,5.2.0
+sc-42.5,sc,System and Communications Protection,Collection Minimization,sc-42,enhancement,,5.2.0
+sc-43,sc,System and Communications Protection,Usage Restrictions,,base,,5.2.0
+sc-44,sc,System and Communications Protection,Detonation Chambers,,base,,5.2.0
+sc-45,sc,System and Communications Protection,System Time Synchronization,,base,,5.2.0
+sc-45.1,sc,System and Communications Protection,Synchronization with Authoritative Time Source,sc-45,enhancement,,5.2.0
+sc-45.2,sc,System and Communications Protection,Secondary Authoritative Time Source,sc-45,enhancement,,5.2.0
+sc-46,sc,System and Communications Protection,Cross Domain Policy Enforcement,,base,,5.2.0
+sc-47,sc,System and Communications Protection,Alternate Communications Paths,,base,,5.2.0
+sc-48,sc,System and Communications Protection,Sensor Relocation,,base,,5.2.0
+sc-48.1,sc,System and Communications Protection,Dynamic Relocation of Sensors or Monitoring Capabilities,sc-48,enhancement,,5.2.0
+sc-49,sc,System and Communications Protection,Hardware-enforced Separation and Policy Enforcement,,base,,5.2.0
+sc-50,sc,System and Communications Protection,Software-enforced Separation and Policy Enforcement,,base,,5.2.0
+sc-51,sc,System and Communications Protection,Hardware-based Protection,,base,,5.2.0
+si-1,si,System and Information Integrity,Policy and Procedures,,base,,5.2.0
+si-2,si,System and Information Integrity,Flaw Remediation,,base,,5.2.0
+si-2.1,si,System and Information Integrity,Central Management,si-2,enhancement,withdrawn,5.2.0
+si-2.2,si,System and Information Integrity,Automated Flaw Remediation Status,si-2,enhancement,,5.2.0
+si-2.3,si,System and Information Integrity,Time to Remediate Flaws and Benchmarks for Corrective Actions,si-2,enhancement,,5.2.0
+si-2.4,si,System and Information Integrity,Automated Patch Management Tools,si-2,enhancement,,5.2.0
+si-2.5,si,System and Information Integrity,Automatic Software and Firmware Updates,si-2,enhancement,,5.2.0
+si-2.6,si,System and Information Integrity,Removal of Previous Versions of Software and Firmware,si-2,enhancement,,5.2.0
+si-2.7,si,System and Information Integrity,Root Cause Analysis,si-2,enhancement,,5.2.0
+si-3,si,System and Information Integrity,Malicious Code Protection,,base,,5.2.0
+si-3.1,si,System and Information Integrity,Central Management,si-3,enhancement,withdrawn,5.2.0
+si-3.2,si,System and Information Integrity,Automatic Updates,si-3,enhancement,withdrawn,5.2.0
+si-3.3,si,System and Information Integrity,Non-privileged Users,si-3,enhancement,withdrawn,5.2.0
+si-3.4,si,System and Information Integrity,Updates Only by Privileged Users,si-3,enhancement,,5.2.0
+si-3.5,si,System and Information Integrity,Portable Storage Devices,si-3,enhancement,withdrawn,5.2.0
+si-3.6,si,System and Information Integrity,Testing and Verification,si-3,enhancement,,5.2.0
+si-3.7,si,System and Information Integrity,Nonsignature-based Detection,si-3,enhancement,withdrawn,5.2.0
+si-3.8,si,System and Information Integrity,Detect Unauthorized Commands,si-3,enhancement,,5.2.0
+si-3.9,si,System and Information Integrity,Authenticate Remote Commands,si-3,enhancement,withdrawn,5.2.0
+si-3.10,si,System and Information Integrity,Malicious Code Analysis,si-3,enhancement,,5.2.0
+si-4,si,System and Information Integrity,System Monitoring,,base,,5.2.0
+si-4.1,si,System and Information Integrity,System-wide Intrusion Detection System,si-4,enhancement,,5.2.0
+si-4.2,si,System and Information Integrity,Automated Tools and Mechanisms for Real-time Analysis,si-4,enhancement,,5.2.0
+si-4.3,si,System and Information Integrity,Automated Tool and Mechanism Integration,si-4,enhancement,,5.2.0
+si-4.4,si,System and Information Integrity,Inbound and Outbound Communications Traffic,si-4,enhancement,,5.2.0
+si-4.5,si,System and Information Integrity,System-generated Alerts,si-4,enhancement,,5.2.0
+si-4.6,si,System and Information Integrity,Restrict Non-privileged Users,si-4,enhancement,withdrawn,5.2.0
+si-4.7,si,System and Information Integrity,Automated Response to Suspicious Events,si-4,enhancement,,5.2.0
+si-4.8,si,System and Information Integrity,Protection of Monitoring Information,si-4,enhancement,withdrawn,5.2.0
+si-4.9,si,System and Information Integrity,Testing of Monitoring Tools and Mechanisms,si-4,enhancement,,5.2.0
+si-4.10,si,System and Information Integrity,Visibility of Encrypted Communications,si-4,enhancement,,5.2.0
+si-4.11,si,System and Information Integrity,Analyze Communications Traffic Anomalies,si-4,enhancement,,5.2.0
+si-4.12,si,System and Information Integrity,Automated Organization-generated Alerts,si-4,enhancement,,5.2.0
+si-4.13,si,System and Information Integrity,Analyze Traffic and Event Patterns,si-4,enhancement,,5.2.0
+si-4.14,si,System and Information Integrity,Wireless Intrusion Detection,si-4,enhancement,,5.2.0
+si-4.15,si,System and Information Integrity,Wireless to Wireline Communications,si-4,enhancement,,5.2.0
+si-4.16,si,System and Information Integrity,Correlate Monitoring Information,si-4,enhancement,,5.2.0
+si-4.17,si,System and Information Integrity,Integrated Situational Awareness,si-4,enhancement,,5.2.0
+si-4.18,si,System and Information Integrity,Analyze Traffic and Covert Exfiltration,si-4,enhancement,,5.2.0
+si-4.19,si,System and Information Integrity,Risk for Individuals,si-4,enhancement,,5.2.0
+si-4.20,si,System and Information Integrity,Privileged Users,si-4,enhancement,,5.2.0
+si-4.21,si,System and Information Integrity,Probationary Periods,si-4,enhancement,,5.2.0
+si-4.22,si,System and Information Integrity,Unauthorized Network Services,si-4,enhancement,,5.2.0
+si-4.23,si,System and Information Integrity,Host-based Devices,si-4,enhancement,,5.2.0
+si-4.24,si,System and Information Integrity,Indicators of Compromise,si-4,enhancement,,5.2.0
+si-4.25,si,System and Information Integrity,Optimize Network Traffic Analysis,si-4,enhancement,,5.2.0
+si-5,si,System and Information Integrity,"Security Alerts, Advisories, and Directives",,base,,5.2.0
+si-5.1,si,System and Information Integrity,Automated Alerts and Advisories,si-5,enhancement,,5.2.0
+si-6,si,System and Information Integrity,Security and Privacy Function Verification,,base,,5.2.0
+si-6.1,si,System and Information Integrity,Notification of Failed Security Tests,si-6,enhancement,withdrawn,5.2.0
+si-6.2,si,System and Information Integrity,Automation Support for Distributed Testing,si-6,enhancement,,5.2.0
+si-6.3,si,System and Information Integrity,Report Verification Results,si-6,enhancement,,5.2.0
+si-7,si,System and Information Integrity,"Software, Firmware, and Information Integrity",,base,,5.2.0
+si-7.1,si,System and Information Integrity,Integrity Checks,si-7,enhancement,,5.2.0
+si-7.2,si,System and Information Integrity,Automated Notifications of Integrity Violations,si-7,enhancement,,5.2.0
+si-7.3,si,System and Information Integrity,Centrally Managed Integrity Tools,si-7,enhancement,,5.2.0
+si-7.4,si,System and Information Integrity,Tamper-evident Packaging,si-7,enhancement,withdrawn,5.2.0
+si-7.5,si,System and Information Integrity,Automated Response to Integrity Violations,si-7,enhancement,,5.2.0
+si-7.6,si,System and Information Integrity,Cryptographic Protection,si-7,enhancement,,5.2.0
+si-7.7,si,System and Information Integrity,Integration of Detection and Response,si-7,enhancement,,5.2.0
+si-7.8,si,System and Information Integrity,Auditing Capability for Significant Events,si-7,enhancement,,5.2.0
+si-7.9,si,System and Information Integrity,Verify Boot Process,si-7,enhancement,,5.2.0
+si-7.10,si,System and Information Integrity,Protection of Boot Firmware,si-7,enhancement,,5.2.0
+si-7.11,si,System and Information Integrity,Confined Environments with Limited Privileges,si-7,enhancement,withdrawn,5.2.0
+si-7.12,si,System and Information Integrity,Integrity Verification,si-7,enhancement,,5.2.0
+si-7.13,si,System and Information Integrity,Code Execution in Protected Environments,si-7,enhancement,withdrawn,5.2.0
+si-7.14,si,System and Information Integrity,Binary or Machine Executable Code,si-7,enhancement,withdrawn,5.2.0
+si-7.15,si,System and Information Integrity,Code Authentication,si-7,enhancement,,5.2.0
+si-7.16,si,System and Information Integrity,Time Limit on Process Execution Without Supervision,si-7,enhancement,,5.2.0
+si-7.17,si,System and Information Integrity,Runtime Application Self-protection,si-7,enhancement,,5.2.0
+si-8,si,System and Information Integrity,Spam Protection,,base,,5.2.0
+si-8.1,si,System and Information Integrity,Central Management,si-8,enhancement,withdrawn,5.2.0
+si-8.2,si,System and Information Integrity,Automatic Updates,si-8,enhancement,,5.2.0
+si-8.3,si,System and Information Integrity,Continuous Learning Capability,si-8,enhancement,,5.2.0
+si-9,si,System and Information Integrity,Information Input Restrictions,,base,withdrawn,5.2.0
+si-10,si,System and Information Integrity,Information Input Validation,,base,,5.2.0
+si-10.1,si,System and Information Integrity,Manual Override Capability,si-10,enhancement,,5.2.0
+si-10.2,si,System and Information Integrity,Review and Resolve Errors,si-10,enhancement,,5.2.0
+si-10.3,si,System and Information Integrity,Predictable Behavior,si-10,enhancement,,5.2.0
+si-10.4,si,System and Information Integrity,Timing Interactions,si-10,enhancement,,5.2.0
+si-10.5,si,System and Information Integrity,Restrict Inputs to Trusted Sources and Approved Formats,si-10,enhancement,,5.2.0
+si-10.6,si,System and Information Integrity,Injection Prevention,si-10,enhancement,,5.2.0
+si-11,si,System and Information Integrity,Error Handling,,base,,5.2.0
+si-12,si,System and Information Integrity,Information Management and Retention,,base,,5.2.0
+si-12.1,si,System and Information Integrity,Limit Personally Identifiable Information Elements,si-12,enhancement,,5.2.0
+si-12.2,si,System and Information Integrity,"Minimize Personally Identifiable Information in Testing, Training, and Research",si-12,enhancement,,5.2.0
+si-12.3,si,System and Information Integrity,Information Disposal,si-12,enhancement,,5.2.0
+si-13,si,System and Information Integrity,Predictable Failure Prevention,,base,,5.2.0
+si-13.1,si,System and Information Integrity,Transferring Component Responsibilities,si-13,enhancement,,5.2.0
+si-13.2,si,System and Information Integrity,Time Limit on Process Execution Without Supervision,si-13,enhancement,withdrawn,5.2.0
+si-13.3,si,System and Information Integrity,Manual Transfer Between Components,si-13,enhancement,,5.2.0
+si-13.4,si,System and Information Integrity,Standby Component Installation and Notification,si-13,enhancement,,5.2.0
+si-13.5,si,System and Information Integrity,Failover Capability,si-13,enhancement,,5.2.0
+si-14,si,System and Information Integrity,Non-persistence,,base,,5.2.0
+si-14.1,si,System and Information Integrity,Refresh from Trusted Sources,si-14,enhancement,,5.2.0
+si-14.2,si,System and Information Integrity,Non-persistent Information,si-14,enhancement,,5.2.0
+si-14.3,si,System and Information Integrity,Non-persistent Connectivity,si-14,enhancement,,5.2.0
+si-15,si,System and Information Integrity,Information Output Filtering,,base,,5.2.0
+si-16,si,System and Information Integrity,Memory Protection,,base,,5.2.0
+si-17,si,System and Information Integrity,Fail-safe Procedures,,base,,5.2.0
+si-18,si,System and Information Integrity,Personally Identifiable Information Quality Operations,,base,,5.2.0
+si-18.1,si,System and Information Integrity,Automation Support,si-18,enhancement,,5.2.0
+si-18.2,si,System and Information Integrity,Data Tags,si-18,enhancement,,5.2.0
+si-18.3,si,System and Information Integrity,Collection,si-18,enhancement,,5.2.0
+si-18.4,si,System and Information Integrity,Individual Requests,si-18,enhancement,,5.2.0
+si-18.5,si,System and Information Integrity,Notice of Correction or Deletion,si-18,enhancement,,5.2.0
+si-19,si,System and Information Integrity,De-identification,,base,,5.2.0
+si-19.1,si,System and Information Integrity,Collection,si-19,enhancement,,5.2.0
+si-19.2,si,System and Information Integrity,Archiving,si-19,enhancement,,5.2.0
+si-19.3,si,System and Information Integrity,Release,si-19,enhancement,,5.2.0
+si-19.4,si,System and Information Integrity,"Removal, Masking, Encryption, Hashing, or Replacement of Direct Identifiers",si-19,enhancement,,5.2.0
+si-19.5,si,System and Information Integrity,Statistical Disclosure Control,si-19,enhancement,,5.2.0
+si-19.6,si,System and Information Integrity,Differential Privacy,si-19,enhancement,,5.2.0
+si-19.7,si,System and Information Integrity,Validated Algorithms and Software,si-19,enhancement,,5.2.0
+si-19.8,si,System and Information Integrity,Motivated Intruder,si-19,enhancement,,5.2.0
+si-20,si,System and Information Integrity,Tainting,,base,,5.2.0
+si-21,si,System and Information Integrity,Information Refresh,,base,,5.2.0
+si-22,si,System and Information Integrity,Information Diversity,,base,,5.2.0
+si-23,si,System and Information Integrity,Information Fragmentation,,base,,5.2.0
+sr-1,sr,Supply Chain Risk Management,Policy and Procedures,,base,,5.2.0
+sr-2,sr,Supply Chain Risk Management,Supply Chain Risk Management Plan,,base,,5.2.0
+sr-2.1,sr,Supply Chain Risk Management,Establish SCRM Team,sr-2,enhancement,,5.2.0
+sr-3,sr,Supply Chain Risk Management,Supply Chain Controls and Processes,,base,,5.2.0
+sr-3.1,sr,Supply Chain Risk Management,Diverse Supply Base,sr-3,enhancement,,5.2.0
+sr-3.2,sr,Supply Chain Risk Management,Limitation of Harm,sr-3,enhancement,,5.2.0
+sr-3.3,sr,Supply Chain Risk Management,Sub-tier Flow Down,sr-3,enhancement,,5.2.0
+sr-4,sr,Supply Chain Risk Management,Provenance,,base,,5.2.0
+sr-4.1,sr,Supply Chain Risk Management,Identity,sr-4,enhancement,,5.2.0
+sr-4.2,sr,Supply Chain Risk Management,Track and Trace,sr-4,enhancement,,5.2.0
+sr-4.3,sr,Supply Chain Risk Management,Validate as Genuine and Not Altered,sr-4,enhancement,,5.2.0
+sr-4.4,sr,Supply Chain Risk Management,Supply Chain Integrity — Pedigree,sr-4,enhancement,,5.2.0
+sr-5,sr,Supply Chain Risk Management,"Acquisition Strategies, Tools, and Methods",,base,,5.2.0
+sr-5.1,sr,Supply Chain Risk Management,Adequate Supply,sr-5,enhancement,,5.2.0
+sr-5.2,sr,Supply Chain Risk Management,"Assessments Prior to Selection, Acceptance, Modification, or Update",sr-5,enhancement,,5.2.0
+sr-6,sr,Supply Chain Risk Management,Supplier Assessments and Reviews,,base,,5.2.0
+sr-6.1,sr,Supply Chain Risk Management,Testing and Analysis,sr-6,enhancement,,5.2.0
+sr-7,sr,Supply Chain Risk Management,Supply Chain Operations Security,,base,,5.2.0
+sr-8,sr,Supply Chain Risk Management,Notification Agreements,,base,,5.2.0
+sr-9,sr,Supply Chain Risk Management,Tamper Resistance and Detection,,base,,5.2.0
+sr-9.1,sr,Supply Chain Risk Management,Multiple Stages of System Development Life Cycle,sr-9,enhancement,,5.2.0
+sr-10,sr,Supply Chain Risk Management,Inspection of Systems or Components,,base,,5.2.0
+sr-11,sr,Supply Chain Risk Management,Component Authenticity,,base,,5.2.0
+sr-11.1,sr,Supply Chain Risk Management,Anti-counterfeit Training,sr-11,enhancement,,5.2.0
+sr-11.2,sr,Supply Chain Risk Management,Configuration Control for Component Service and Repair,sr-11,enhancement,,5.2.0
+sr-11.3,sr,Supply Chain Risk Management,Anti-counterfeit Scanning,sr-11,enhancement,,5.2.0
+sr-12,sr,Supply Chain Risk Management,Component Disposal,,base,,5.2.0

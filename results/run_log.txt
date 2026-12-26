@@ -1,0 +1,7 @@
+OSCAL: 1196 unique controls; SHA-256 verified
+c10 SAW MAE 3.293901041666036e-05 ranking [1, 2, 3]
+c10 WP MAE 1.1470296902074222e-06 ranking [1, 2, 3]
+c7 SAW MAE 0.0038076301562499936 ranking [1, 2, 3]
+c7 WP MAE 0.004505975182106104 ranking [2, 1, 3]
+Reduced benchmark: 3 published case matrices; 31 rows. Full source reproduction remains 1 case.
+Completed full reproduction, 3 sensitivity seeds, diagnostics, reduced benchmark on 3 published cases, and OSCAL audit.

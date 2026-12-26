@@ -1,0 +1,7 @@
+method,AHP_adapted,MADM-Mono,MARCOS_adapted,SAW,Traditional,WP
+AHP_adapted,1.0,0.5,1.0,0.5,1.0,0.5
+MADM-Mono,0.5,1.0,0.5,1.0,0.5,1.0
+MARCOS_adapted,1.0,0.5,1.0,0.5,1.0,0.5
+SAW,0.5,1.0,0.5,1.0,0.5,1.0
+Traditional,1.0,0.5,1.0,0.5,1.0,0.5
+WP,0.5,1.0,0.5,1.0,0.5,1.0

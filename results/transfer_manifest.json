@@ -1,0 +1,63 @@
+{
+  "datasets": [
+    {
+      "dataset": "waqdan2025",
+      "doi": "10.5220/0013081700003899",
+      "source": "ICISSP 2025 Table 8–11",
+      "data_type": "published case",
+      "vulnerability_kind": "CVSS",
+      "raw_sha256": "0f10f3a6240580082e1fea127ae12ee4a67fc7691a02d420e2d3a52b7d66bc0f",
+      "reference_formula": "published WP risk, full framework; SAW has same rank",
+      "rows": 3,
+      "normalization": "weighted mean of four I and four P criteria, CVSS/10",
+      "duplicate_value_rows": 0
+    },
+    {
+      "dataset": "nadifi2025",
+      "file": "nadifi2025_tables6_7.csv",
+      "doi": "10.3991/ijoe.v21i09.55517",
+      "url": "https://online-journals.org/index.php/i-joe/article/download/55517/16391",
+      "source": "Nadifi, Ouaissa, Ouaissa, Alhyan, Kartit (2025), International Journal of Online and Biomedical Engineering, 21(9), 63–80",
+      "location": "Table 6 (printed p.75) CVSS; Table 7 (p.76) risk matrix; join by threat identifier",
+      "license": "CC-BY (stated on printed p.63)",
+      "rows": 17,
+      "impact_divisor": 5,
+      "likelihood_divisor": 5,
+      "vulnerability_divisor": 10,
+      "vulnerability_kind": "CVSS 3.1 as printed in Table 6",
+      "reference_formula": "impact * likelihood",
+      "data_type": "published modeled healthcare threat assessments, not observed outcomes",
+      "raw_sha256": "da5de307dcc8a450ef2b12fce90641e036ebe79f54092606c7a5293d6da6a825",
+      "normalization": "divide I/P/V by documented experimental divisors",
+      "duplicate_value_rows": 3
+    },
+    {
+      "dataset": "huda2024",
+      "file": "huda2024_table3.csv",
+      "doi": "10.3390/s24165282",
+      "url": "https://www.mdpi.com/1424-8220/24/16/5282",
+      "source": "Huda, Islam, Abawajy, Kottala, Ahmad (2024), Sensors 24(16), 5282",
+      "location": "Table 3, IoMT Devices and infrastructure, all 11 numeric asset rows in table order",
+      "license": "CC BY 4.0 (publisher article footer)",
+      "rows": 11,
+      "impact_divisor": 10,
+      "likelihood_divisor": 10,
+      "vulnerability_divisor": 10,
+      "vulnerability_kind": "source vulnerability rating, NOT CVSS",
+      "reference_formula": "impact * likelihood * vulnerability",
+      "data_type": "published modeled hospital risk assessment, not observed outcomes",
+      "raw_sha256": "e96c9cd62d04190d6ae82a6f2c5101beb3eb56a05e4e1d06db8e7042bd92ae46",
+      "normalization": "divide I/P/V by documented experimental divisors",
+      "duplicate_value_rows": 1
+    }
+  ],
+  "transfer_cases": 3,
+  "cases_with_full_original_MADM_fields": 1,
+  "experimental_c": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "q": "omitted in reduced benchmark; not imputed",
+  "reference": "author-calculated reference ranks, not empirical ground truth"
+}

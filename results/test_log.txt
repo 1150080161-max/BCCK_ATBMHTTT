@@ -1,0 +1,28 @@
+test_all_methods (test_comparison.Comparison.test_all_methods) ... ok
+test_count (test_comparison.Comparison.test_count) ... ok
+test_finite (test_comparison.Comparison.test_finite) ... ok
+test_empty_external_blocked (test_data.Data.test_empty_external_blocked) ... ok
+test_oscal (test_data.Data.test_oscal) ... ok
+test_invalid (test_madm.TestMADM.test_invalid) ... ok
+test_invalid_weight (test_madm.TestMADM.test_invalid_weight) ... ok
+test_missing (test_madm.TestMADM.test_missing) ... ok
+test_mono_increases (test_madm.TestMADM.test_mono_increases) ... ok
+test_mono_multi_cvss (test_madm.TestMADM.test_mono_multi_cvss) ... ok
+test_original_wp_decreases (test_madm.TestMADM.test_original_wp_decreases) ... ok
+test_reproduce_medical_sensors (test_madm.TestMADM.test_reproduce_medical_sensors) ... ok
+test_saw (test_madm.TestMADM.test_saw) ... ok
+test_wp (test_madm.TestMADM.test_wp) ... ok
+test_all_methods (test_transfer.TransferTest.test_all_methods) ... ok
+test_bad_inputs (test_transfer.TransferTest.test_bad_inputs) ... ok
+test_monotonicity (test_transfer.TransferTest.test_monotonicity) ... ok
+test_normalization_finite (test_transfer.TransferTest.test_normalization_finite) ... ok
+test_reduced_saw_equals_mono (test_transfer.TransferTest.test_reduced_saw_equals_mono) ... ok
+test_reference_formulas (test_transfer.TransferTest.test_reference_formulas) ... ok
+test_three_sources (test_transfer.TransferTest.test_three_sources) ... ok
+test_ties (test_transfer.TransferTest.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.563s
+
+OK
+OSCAL: 1196 unique controls; SHA-256 verified

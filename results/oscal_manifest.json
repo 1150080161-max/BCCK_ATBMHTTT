@@ -1,0 +1,26 @@
+{
+  "source": "Teacher-supplied oscal-content-main.zip",
+  "source_repository": "https://github.com/usnistgov/oscal-content",
+  "archive_bytes": 12554229,
+  "sha256": "66bb808564e9222d4eeb69ddc9221d986ddfae8a6ee9ae075f8c617ee6058247",
+  "catalog_path": "oscal-content-main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+  "catalog_sha256": "01f37cf90ea99d92242c936cbfbdebcc338eef1f71454e2acac36cc56e9bc062",
+  "version": "5.2.0",
+  "oscal_version": "1.2.2",
+  "catalog_last_modified": "2026-05-11T16:01:09.00000-00:00",
+  "local_verification_date": "2026-12-26",
+  "original_download_date": "not provided",
+  "license_file": "data/raw/LICENSE_OSCAL.md",
+  "families": 20,
+  "controls": 1196,
+  "duplicates": 0,
+  "types": {
+    "base": 324,
+    "enhancement": 872
+  },
+  "status": {
+    "not marked withdrawn": 1014,
+    "withdrawn": 182
+  },
+  "role": "Control catalog; not ground truth for MADM risk scores"
+}
