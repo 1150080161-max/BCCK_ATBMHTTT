@@ -1,6 +1,6 @@
 # IoT Risk Assessment
 
-**Đề tài 41 — Môn An toàn và Bảo mật Hệ thống Thông tin**
+**Đề tài DT041 — Môn An toàn và Bảo mật Hệ thống Thông tin**
 
 Khung đánh giá rủi ro an toàn thông tin trong môi trường IoT dựa trên phương pháp ra quyết định đa thuộc tính (MADM). Dự án tái lập kết quả SAW và WP của một công trình năm 2025, phân tích hạn chế của WP khi mức nghiêm trọng của lỗ hổng thay đổi và đề xuất biến thể MADM-Mono.
 
